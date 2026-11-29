@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T12:57:40.700Z",
+ "generatedAt": "2026-11-29T13:19:27.555Z",
  "months": [
   "2026-12",
   "2027-01",
@@ -13,7 +13,7 @@
      "dest": "MAN",
      "city": "Manchester",
      "country": "Royaume-Uni",
-     "price": 29.98,
+     "price": 32.44,
      "out": "2026-12-10",
      "in": "2026-12-16"
     },
@@ -23,7 +23,7 @@
      "country": "Albanie",
      "price": 33.98,
      "out": "2026-12-13",
-     "in": "2026-12-16"
+     "in": "2026-12-18"
     },
     {
      "dest": "ORK",
@@ -37,7 +37,15 @@
      "dest": "BGY",
      "city": "Bergamo",
      "country": "Italie",
-     "price": 38.18,
+     "price": 37.18,
+     "out": "2026-12-06",
+     "in": "2026-12-12"
+    },
+    {
+     "dest": "TRN",
+     "city": "Turin",
+     "country": "Italie",
+     "price": 39.98,
      "out": "2026-12-06",
      "in": "2026-12-12"
     },
@@ -45,17 +53,25 @@
      "dest": "DUB",
      "city": "Dublin",
      "country": "Irlande",
-     "price": 41.52,
-     "out": "2026-12-05",
-     "in": "2026-12-12"
+     "price": 39.98,
+     "out": "2026-12-12",
+     "in": "2026-12-19"
     },
     {
-     "dest": "TRN",
-     "city": "Turin",
-     "country": "Italie",
-     "price": 41.98,
-     "out": "2026-12-06",
-     "in": "2026-12-13"
+     "dest": "EDI",
+     "city": "Édimbourg",
+     "country": "Royaume-Uni",
+     "price": 40.76,
+     "out": "2026-12-03",
+     "in": "2026-12-10"
+    },
+    {
+     "dest": "KRK",
+     "city": "Cracovie",
+     "country": "Pologne",
+     "price": 40.82,
+     "out": "2026-12-05",
+     "in": "2026-12-12"
     },
     {
      "dest": "BLQ",
@@ -64,22 +80,6 @@
      "price": 42.58,
      "out": "2026-12-11",
      "in": "2026-12-16"
-    },
-    {
-     "dest": "PSR",
-     "city": "Pescara",
-     "country": "Italie",
-     "price": 42.58,
-     "out": "2026-12-02",
-     "in": "2026-12-09"
-    },
-    {
-     "dest": "KRK",
-     "city": "Cracovie",
-     "country": "Pologne",
-     "price": 43.69,
-     "out": "2026-12-05",
-     "in": "2026-12-12"
     },
     {
      "dest": "SDR",
@@ -94,7 +94,7 @@
      "city": "Essaouira",
      "country": "Maroc",
      "price": 43.98,
-     "out": "2026-12-08",
+     "out": "2026-12-10",
      "in": "2026-12-15"
     },
     {
@@ -106,34 +106,10 @@
      "in": "2026-12-17"
     },
     {
-     "dest": "EDI",
-     "city": "Édimbourg",
-     "country": "Royaume-Uni",
-     "price": 44.73,
-     "out": "2026-12-03",
-     "in": "2026-12-10"
-    },
-    {
-     "dest": "CAG",
-     "city": "Cagliari",
-     "country": "Italie",
-     "price": 45.08,
-     "out": "2026-12-04",
-     "in": "2026-12-10"
-    },
-    {
-     "dest": "VLC",
-     "city": "Valence",
-     "country": "Espagne",
-     "price": 46.98,
-     "out": "2026-12-06",
-     "in": "2026-12-12"
-    },
-    {
      "dest": "KUN",
      "city": "Kaunas",
      "country": "Lituanie",
-     "price": 46.98,
+     "price": 45.98,
      "out": "2026-12-04",
      "in": "2026-12-06"
     },
@@ -141,7 +117,79 @@
      "dest": "MLA",
      "city": "Malte",
      "country": "Malte",
+     "price": 45.98,
+     "out": "2026-12-06",
+     "in": "2026-12-12"
+    },
+    {
+     "dest": "PSR",
+     "city": "Pescara",
+     "country": "Italie",
+     "price": 46.79,
+     "out": "2026-12-11",
+     "in": "2026-12-16"
+    },
+    {
+     "dest": "CAG",
+     "city": "Cagliari",
+     "country": "Italie",
      "price": 46.98,
+     "out": "2026-12-04",
+     "in": "2026-12-11"
+    },
+    {
+     "dest": "MRS",
+     "city": "Marseille",
+     "country": "France",
+     "price": 47.16,
+     "out": "2026-12-08",
+     "in": "2026-12-15"
+    },
+    {
+     "dest": "CDT",
+     "city": "Castellon",
+     "country": "Espagne",
+     "price": 48.98,
+     "out": "2026-12-11",
+     "in": "2026-12-18"
+    },
+    {
+     "dest": "PMO",
+     "city": "Palerme",
+     "country": "Italie",
+     "price": 50.55,
+     "out": "2026-12-12",
+     "in": "2026-12-18"
+    },
+    {
+     "dest": "FAO",
+     "city": "Faro",
+     "country": "Portugal",
+     "price": 50.97,
+     "out": "2026-12-06",
+     "in": "2026-12-13"
+    },
+    {
+     "dest": "BUD",
+     "city": "Budapest",
+     "country": "Hongrie",
+     "price": 50.98,
+     "out": "2026-12-12",
+     "in": "2026-12-19"
+    },
+    {
+     "dest": "GRO",
+     "city": "Girona",
+     "country": "Espagne",
+     "price": 51.55,
+     "out": "2026-12-13",
+     "in": "2026-12-18"
+    },
+    {
+     "dest": "VLC",
+     "city": "Valence",
+     "country": "Espagne",
+     "price": 51.98,
      "out": "2026-12-06",
      "in": "2026-12-12"
     },
@@ -149,137 +197,89 @@
      "dest": "PSA",
      "city": "Pise",
      "country": "Italie",
-     "price": 48.98,
+     "price": 51.98,
      "out": "2026-12-05",
      "in": "2026-12-12"
-    },
-    {
-     "dest": "MRS",
-     "city": "Marseille",
-     "country": "France",
-     "price": 49.98,
-     "out": "2026-12-08",
-     "in": "2026-12-15"
-    },
-    {
-     "dest": "FAO",
-     "city": "Faro",
-     "country": "Portugal",
-     "price": 50.91,
-     "out": "2026-12-06",
-     "in": "2026-12-13"
-    },
-    {
-     "dest": "CDT",
-     "city": "Castellon",
-     "country": "Espagne",
-     "price": 51.98,
-     "out": "2026-12-11",
-     "in": "2026-12-18"
-    },
-    {
-     "dest": "BUD",
-     "city": "Budapest",
-     "country": "Hongrie",
-     "price": 52.98,
-     "out": "2026-12-13",
-     "in": "2026-12-20"
-    },
-    {
-     "dest": "AOI",
-     "city": "Ancône",
-     "country": "Italie",
-     "price": 53.73,
-     "out": "2026-12-07",
-     "in": "2026-12-14"
-    },
-    {
-     "dest": "GRO",
-     "city": "Girona",
-     "country": "Espagne",
-     "price": 54.41,
-     "out": "2026-12-13",
-     "in": "2026-12-17"
-    },
-    {
-     "dest": "PMO",
-     "city": "Palerme",
-     "country": "Italie",
-     "price": 55.48,
-     "out": "2026-12-12",
-     "in": "2026-12-18"
     },
     {
      "dest": "BIQ",
      "city": "Biarritz",
      "country": "France",
-     "price": 55.62,
+     "price": 52.8,
      "out": "2026-12-04",
      "in": "2026-12-11"
     },
     {
-     "dest": "ARN",
-     "city": "Stockholm",
-     "country": "Suède",
-     "price": 55.98,
-     "out": "2026-12-05",
+     "dest": "AOI",
+     "city": "Ancône",
+     "country": "Italie",
+     "price": 54.9,
+     "out": "2026-12-11",
+     "in": "2026-12-18"
+    },
+    {
+     "dest": "CLJ",
+     "city": "Cluj",
+     "country": "Roumanie",
+     "price": 56.98,
+     "out": "2026-12-07",
      "in": "2026-12-12"
     },
     {
      "dest": "CIA",
      "city": "Rome",
      "country": "Italie",
-     "price": 56.27,
+     "price": 59.82,
      "out": "2026-12-02",
      "in": "2026-12-08"
-    },
-    {
-     "dest": "TNG",
-     "city": "Tanger",
-     "country": "Maroc",
-     "price": 57.76,
-     "out": "2026-12-07",
-     "in": "2026-12-09"
     },
     {
      "dest": "SVQ",
      "city": "Séville",
      "country": "Espagne",
-     "price": 60.98,
+     "price": 61.16,
      "out": "2026-12-06",
      "in": "2026-12-13"
-    },
-    {
-     "dest": "CLJ",
-     "city": "Cluj",
-     "country": "Roumanie",
-     "price": 60.98,
-     "out": "2026-12-07",
-     "in": "2026-12-11"
-    },
-    {
-     "dest": "ACE",
-     "city": "Lanzarote",
-     "country": "Espagne",
-     "price": 61.98,
-     "out": "2026-12-10",
-     "in": "2026-12-17"
     },
     {
      "dest": "WRO",
      "city": "Wroclaw",
      "country": "Pologne",
-     "price": 63.99,
+     "price": 62.21,
      "out": "2026-12-07",
      "in": "2026-12-14"
+    },
+    {
+     "dest": "ACE",
+     "city": "Lanzarote",
+     "country": "Espagne",
+     "price": 62.98,
+     "out": "2026-12-10",
+     "in": "2026-12-17"
     },
     {
      "dest": "AGP",
      "city": "Malaga",
      "country": "Espagne",
-     "price": 65.98,
+     "price": 62.98,
      "out": "2026-12-11",
-     "in": "2026-12-18"
+     "in": "2026-12-17"
+    },
+    {
+     "dest": "ARN",
+     "city": "Stockholm",
+     "country": "Suède",
+     "price": 63.98,
+     "out": "2026-12-05",
+     "in": "2026-12-12"
+    },
+    {
+     "dest": "TNG",
+     "city": "Tanger",
+     "country": "Maroc",
+     "price": 65.8,
+     "out": "2026-12-06",
+     "in": "2026-12-09"
     },
     {
      "dest": "CTA",
@@ -290,28 +290,12 @@
      "in": "2026-12-12"
     },
     {
-     "dest": "VIE",
-     "city": "Vienna",
-     "country": "Autriche",
-     "price": 66.9,
-     "out": "2026-12-05",
-     "in": "2026-12-12"
-    },
-    {
-     "dest": "BDS",
-     "city": "Brindisi",
+     "dest": "BRI",
+     "city": "Bari",
      "country": "Italie",
-     "price": 67.44,
-     "out": "2026-12-04",
-     "in": "2026-12-11"
-    },
-    {
-     "dest": "FEZ",
-     "city": "Fes",
-     "country": "Maroc",
-     "price": 69.11,
-     "out": "2026-12-08",
-     "in": "2026-12-15"
+     "price": 67.98,
+     "out": "2026-12-12",
+     "in": "2026-12-18"
     },
     {
      "dest": "FNC",
@@ -322,28 +306,28 @@
      "in": "2026-12-14"
     },
     {
-     "dest": "BTS",
-     "city": "Bratislava",
-     "country": "Slovaquie",
-     "price": 70.71,
-     "out": "2026-12-06",
-     "in": "2026-12-13"
-    },
-    {
-     "dest": "RAK",
-     "city": "Marrakech",
-     "country": "Maroc",
-     "price": 70.92,
-     "out": "2026-12-08",
-     "in": "2026-12-10"
-    },
-    {
-     "dest": "PMI",
-     "city": "Palma",
+     "dest": "VIT",
+     "city": "Vitoria-Gasteiz",
      "country": "Espagne",
-     "price": 71.98,
-     "out": "2026-12-23",
-     "in": "2026-12-30"
+     "price": 69.98,
+     "out": "2026-12-04",
+     "in": "2026-12-11"
+    },
+    {
+     "dest": "TTU",
+     "city": "Tétouan",
+     "country": "Maroc",
+     "price": 70.08,
+     "out": "2026-12-07",
+     "in": "2026-12-14"
+    },
+    {
+     "dest": "FEZ",
+     "city": "Fes",
+     "country": "Maroc",
+     "price": 70.27,
+     "out": "2026-12-07",
+     "in": "2026-12-14"
     },
     {
      "dest": "PRG",
@@ -354,28 +338,20 @@
      "in": "2027-01-06"
     },
     {
-     "dest": "VIT",
-     "city": "Vitoria-Gasteiz",
+     "dest": "VIE",
+     "city": "Vienna",
+     "country": "Autriche",
+     "price": 73.54,
+     "out": "2026-12-05",
+     "in": "2026-12-12"
+    },
+    {
+     "dest": "PMI",
+     "city": "Palma",
      "country": "Espagne",
-     "price": 72.98,
-     "out": "2026-12-04",
-     "in": "2026-12-11"
-    },
-    {
-     "dest": "BRI",
-     "city": "Bari",
-     "country": "Italie",
-     "price": 72.98,
-     "out": "2026-12-12",
-     "in": "2026-12-18"
-    },
-    {
-     "dest": "TTU",
-     "city": "Tétouan",
-     "country": "Maroc",
-     "price": 74.73,
-     "out": "2026-12-07",
-     "in": "2026-12-14"
+     "price": 74.98,
+     "out": "2026-12-23",
+     "in": "2026-12-30"
     },
     {
      "dest": "WAW",
@@ -386,172 +362,196 @@
      "in": "2027-01-07"
     },
     {
-     "dest": "LPA",
-     "city": "Grande Canarie",
-     "country": "Espagne",
-     "price": 80.3,
-     "out": "2026-12-02",
-     "in": "2026-12-09"
-    },
-    {
-     "dest": "NDR",
-     "city": "Nador",
+     "dest": "RAK",
+     "city": "Marrakech",
      "country": "Maroc",
-     "price": 82.15,
-     "out": "2026-12-10",
-     "in": "2026-12-17"
+     "price": 76.98,
+     "out": "2026-12-09",
+     "in": "2026-12-11"
     },
     {
-     "dest": "TLS",
-     "city": "Toulouse",
-     "country": "France",
-     "price": 82.22,
-     "out": "2026-12-08",
-     "in": "2026-12-15"
+     "dest": "BTS",
+     "city": "Bratislava",
+     "country": "Slovaquie",
+     "price": 78.03,
+     "out": "2026-12-06",
+     "in": "2026-12-13"
     },
     {
-     "dest": "BCN",
-     "city": "Barcelone",
-     "country": "Espagne",
-     "price": 85.98,
-     "out": "2026-12-05",
-     "in": "2026-12-12"
-    },
-    {
-     "dest": "LIS",
-     "city": "Lisbonne",
-     "country": "Portugal",
-     "price": 85.98,
-     "out": "2026-12-03",
-     "in": "2026-12-10"
+     "dest": "BDS",
+     "city": "Brindisi",
+     "country": "Italie",
+     "price": 78.16,
+     "out": "2026-12-04",
+     "in": "2026-12-11"
     },
     {
      "dest": "ALC",
      "city": "Alicante",
      "country": "Espagne",
-     "price": 86.98,
+     "price": 81.98,
      "out": "2026-12-12",
      "in": "2026-12-14"
+    },
+    {
+     "dest": "NDR",
+     "city": "Nador",
+     "country": "Maroc",
+     "price": 84.98,
+     "out": "2026-12-08",
+     "in": "2026-12-15"
+    },
+    {
+     "dest": "LPA",
+     "city": "Grande Canarie",
+     "country": "Espagne",
+     "price": 85.3,
+     "out": "2026-12-02",
+     "in": "2026-12-09"
+    },
+    {
+     "dest": "BCN",
+     "city": "Barcelone",
+     "country": "Espagne",
+     "price": 86.01,
+     "out": "2026-12-11",
+     "in": "2026-12-13"
     },
     {
      "dest": "FUE",
      "city": "Fuerteventura",
      "country": "Espagne",
-     "price": 87.01,
+     "price": 86.01,
      "out": "2026-12-08",
      "in": "2026-12-15"
     },
     {
-     "dest": "RBA",
-     "city": "Rabat",
-     "country": "Maroc",
-     "price": 88.41,
-     "out": "2026-12-07",
-     "in": "2026-12-13"
+     "dest": "TLS",
+     "city": "Toulouse",
+     "country": "France",
+     "price": 87.58,
+     "out": "2026-12-08",
+     "in": "2026-12-15"
     },
     {
      "dest": "PGF",
      "city": "Perpignan",
      "country": "France",
-     "price": 88.5,
-     "out": "2026-12-11",
-     "in": "2026-12-14"
-    },
-    {
-     "dest": "SUF",
-     "city": "Lamezia",
-     "country": "Italie",
-     "price": 89.98,
-     "out": "2026-12-04",
+     "price": 87.81,
+     "out": "2026-12-07",
      "in": "2026-12-11"
-    },
-    {
-     "dest": "BZR",
-     "city": "Béziers",
-     "country": "France",
-     "price": 91.51,
-     "out": "2026-12-11",
-     "in": "2026-12-13"
     },
     {
      "dest": "TFS",
      "city": "Tenerife",
      "country": "Espagne",
-     "price": 93.98,
+     "price": 89.98,
      "out": "2026-12-06",
      "in": "2026-12-12"
     },
     {
-     "dest": "OPO",
-     "city": "Porto",
-     "country": "Portugal",
-     "price": 94.98,
-     "out": "2026-12-05",
-     "in": "2026-12-10"
-    },
-    {
-     "dest": "AGA",
-     "city": "Agadir",
-     "country": "Maroc",
-     "price": 97.98,
-     "out": "2026-12-02",
-     "in": "2026-12-08"
+     "dest": "BZR",
+     "city": "Béziers",
+     "country": "France",
+     "price": 91.07,
+     "out": "2026-12-06",
+     "in": "2026-12-11"
     },
     {
      "dest": "HEL",
      "city": "Helsinki",
      "country": "Finlande",
-     "price": 98.44,
-     "out": "2026-12-05",
-     "in": "2026-12-12"
+     "price": 91.28,
+     "out": "2026-12-12",
+     "in": "2026-12-14"
+    },
+    {
+     "dest": "RBA",
+     "city": "Rabat",
+     "country": "Maroc",
+     "price": 92.51,
+     "out": "2026-12-08",
+     "in": "2026-12-15"
+    },
+    {
+     "dest": "SUF",
+     "city": "Lamezia",
+     "country": "Italie",
+     "price": 92.98,
+     "out": "2026-12-04",
+     "in": "2026-12-11"
+    },
+    {
+     "dest": "LIS",
+     "city": "Lisbonne",
+     "country": "Portugal",
+     "price": 92.98,
+     "out": "2026-12-03",
+     "in": "2026-12-09"
     },
     {
      "dest": "RIX",
      "city": "Riga",
      "country": "Lettonie",
-     "price": 103.98,
+     "price": 95.98,
      "out": "2026-12-07",
      "in": "2026-12-14"
     },
     {
-     "dest": "ATH",
-     "city": "Athènes",
-     "country": "Grèce",
-     "price": 104.51,
-     "out": "2026-12-06",
-     "in": "2026-12-13"
+     "dest": "AGA",
+     "city": "Agadir",
+     "country": "Maroc",
+     "price": 97.4,
+     "out": "2026-12-07",
+     "in": "2026-12-10"
     },
     {
      "dest": "MAD",
      "city": "Madrid",
      "country": "Espagne",
-     "price": 106.98,
-     "out": "2026-12-05",
-     "in": "2026-12-11"
-    },
-    {
-     "dest": "SKG",
-     "city": "Thessalonique",
-     "country": "Grèce",
-     "price": 113.98,
-     "out": "2026-12-07",
-     "in": "2026-12-12"
-    },
-    {
-     "dest": "SOF",
-     "city": "Sofia",
-     "country": "Bulgarie",
-     "price": 115.98,
-     "out": "2026-12-08",
+     "price": 102.98,
+     "out": "2026-12-06",
      "in": "2026-12-11"
     },
     {
      "dest": "RVN",
      "city": "Rovaniemi",
      "country": "Finlande",
-     "price": 117.18,
+     "price": 104.85,
      "out": "2026-12-03",
      "in": "2026-12-10"
+    },
+    {
+     "dest": "ATH",
+     "city": "Athènes",
+     "country": "Grèce",
+     "price": 107.39,
+     "out": "2026-12-12",
+     "in": "2026-12-18"
+    },
+    {
+     "dest": "OPO",
+     "city": "Porto",
+     "country": "Portugal",
+     "price": 107.47,
+     "out": "2026-12-05",
+     "in": "2026-12-11"
+    },
+    {
+     "dest": "SOF",
+     "city": "Sofia",
+     "country": "Bulgarie",
+     "price": 109.98,
+     "out": "2026-12-08",
+     "in": "2026-12-11"
+    },
+    {
+     "dest": "IAS",
+     "city": "IASI",
+     "country": "Roumanie",
+     "price": 116.98,
+     "out": "2026-12-04",
+     "in": "2026-12-09"
     },
     {
      "dest": "OUD",
@@ -562,26 +562,26 @@
      "in": "2026-12-11"
     },
     {
+     "dest": "SKG",
+     "city": "Thessalonique",
+     "country": "Grèce",
+     "price": 121.98,
+     "out": "2026-12-07",
+     "in": "2026-12-12"
+    },
+    {
      "dest": "OTP",
      "city": "Bucarest",
      "country": "Roumanie",
-     "price": 118.94,
+     "price": 137.89,
      "out": "2026-12-06",
      "in": "2026-12-11"
-    },
-    {
-     "dest": "IAS",
-     "city": "IASI",
-     "country": "Roumanie",
-     "price": 141.28,
-     "out": "2026-12-04",
-     "in": "2026-12-09"
     },
     {
      "dest": "NAP",
      "city": "Naples",
      "country": "Italie",
-     "price": 144.27,
+     "price": 147.14,
      "out": "2026-12-10",
      "in": "2026-12-17"
     }
@@ -620,14 +620,6 @@
      "in": "2027-01-23"
     },
     {
-     "dest": "EDI",
-     "city": "Édimbourg",
-     "country": "Royaume-Uni",
-     "price": 33.98,
-     "out": "2027-01-11",
-     "in": "2027-01-16"
-    },
-    {
      "dest": "VIE",
      "city": "Vienna",
      "country": "Autriche",
@@ -639,7 +631,7 @@
      "dest": "BUD",
      "city": "Budapest",
      "country": "Hongrie",
-     "price": 35.98,
+     "price": 34.98,
      "out": "2027-01-16",
      "in": "2027-01-22"
     },
@@ -647,33 +639,49 @@
      "dest": "MAN",
      "city": "Manchester",
      "country": "Royaume-Uni",
-     "price": 35.98,
+     "price": 34.98,
      "out": "2027-01-18",
      "in": "2027-01-23"
     },
     {
-     "dest": "BLQ",
-     "city": "Bologne",
+     "dest": "EDI",
+     "city": "Édimbourg",
+     "country": "Royaume-Uni",
+     "price": 34.98,
+     "out": "2027-01-11",
+     "in": "2027-01-16"
+    },
+    {
+     "dest": "TIA",
+     "city": "Tirana",
+     "country": "Albanie",
+     "price": 34.98,
+     "out": "2027-01-16",
+     "in": "2027-01-20"
+    },
+    {
+     "dest": "TRN",
+     "city": "Turin",
      "country": "Italie",
-     "price": 36.98,
-     "out": "2027-01-14",
-     "in": "2027-01-17"
+     "price": 35.98,
+     "out": "2027-01-19",
+     "in": "2027-01-24"
+    },
+    {
+     "dest": "ARN",
+     "city": "Stockholm",
+     "country": "Suède",
+     "price": 35.98,
+     "out": "2027-01-18",
+     "in": "2027-01-22"
     },
     {
      "dest": "PSR",
      "city": "Pescara",
      "country": "Italie",
      "price": 36.98,
-     "out": "2027-01-30",
-     "in": "2027-02-06"
-    },
-    {
-     "dest": "TRN",
-     "city": "Turin",
-     "country": "Italie",
-     "price": 36.98,
-     "out": "2027-01-19",
-     "in": "2027-01-25"
+     "out": "2027-01-16",
+     "in": "2027-01-23"
     },
     {
      "dest": "ORK",
@@ -681,31 +689,39 @@
      "country": "Irlande",
      "price": 36.98,
      "out": "2027-01-08",
-     "in": "2027-01-10"
+     "in": "2027-01-15"
     },
     {
-     "dest": "TIA",
-     "city": "Tirana",
-     "country": "Albanie",
+     "dest": "MLA",
+     "city": "Malte",
+     "country": "Malte",
      "price": 36.98,
-     "out": "2027-01-16",
-     "in": "2027-01-20"
+     "out": "2027-01-17",
+     "in": "2027-01-24"
     },
     {
-     "dest": "ARN",
-     "city": "Stockholm",
-     "country": "Suède",
+     "dest": "CIA",
+     "city": "Rome",
+     "country": "Italie",
      "price": 37.98,
-     "out": "2027-01-18",
-     "in": "2027-01-22"
+     "out": "2027-01-12",
+     "in": "2027-01-14"
     },
     {
-     "dest": "IAS",
-     "city": "IASI",
-     "country": "Roumanie",
+     "dest": "ZAG",
+     "city": "Zagreb",
+     "country": "Croatie",
      "price": 37.98,
-     "out": "2027-01-29",
-     "in": "2027-02-05"
+     "out": "2027-01-09",
+     "in": "2027-01-16"
+    },
+    {
+     "dest": "SOF",
+     "city": "Sofia",
+     "country": "Bulgarie",
+     "price": 37.98,
+     "out": "2027-01-22",
+     "in": "2027-01-24"
     },
     {
      "dest": "BTS",
@@ -716,12 +732,20 @@
      "in": "2027-01-29"
     },
     {
-     "dest": "BIQ",
-     "city": "Biarritz",
+     "dest": "AOI",
+     "city": "Ancône",
+     "country": "Italie",
+     "price": 38.98,
+     "out": "2027-01-11",
+     "in": "2027-01-18"
+    },
+    {
+     "dest": "MRS",
+     "city": "Marseille",
      "country": "France",
      "price": 38.98,
-     "out": "2027-01-10",
-     "in": "2027-01-17"
+     "out": "2027-01-05",
+     "in": "2027-01-12"
     },
     {
      "dest": "CLJ",
@@ -732,138 +756,122 @@
      "in": "2027-01-22"
     },
     {
+     "dest": "IAS",
+     "city": "IASI",
+     "country": "Roumanie",
+     "price": 38.98,
+     "out": "2027-01-29",
+     "in": "2027-02-05"
+    },
+    {
      "dest": "DUB",
      "city": "Dublin",
      "country": "Irlande",
      "price": 38.98,
+     "out": "2027-01-15",
+     "in": "2027-01-22"
+    },
+    {
+     "dest": "SUF",
+     "city": "Lamezia",
+     "country": "Italie",
+     "price": 39.98,
+     "out": "2027-01-29",
+     "in": "2027-01-31"
+    },
+    {
+     "dest": "BIQ",
+     "city": "Biarritz",
+     "country": "France",
+     "price": 39.98,
      "out": "2027-01-08",
-     "in": "2027-01-11"
+     "in": "2027-01-15"
     },
     {
-     "dest": "MLA",
-     "city": "Malte",
-     "country": "Malte",
-     "price": 38.98,
-     "out": "2027-01-17",
-     "in": "2027-01-24"
-    },
-    {
-     "dest": "AOI",
-     "city": "Ancône",
+     "dest": "BLQ",
+     "city": "Bologne",
      "country": "Italie",
-     "price": 39.98,
-     "out": "2027-01-11",
-     "in": "2027-01-18"
-    },
-    {
-     "dest": "CIA",
-     "city": "Rome",
-     "country": "Italie",
-     "price": 39.98,
-     "out": "2027-01-12",
-     "in": "2027-01-16"
-    },
-    {
-     "dest": "ZAG",
-     "city": "Zagreb",
-     "country": "Croatie",
-     "price": 39.98,
-     "out": "2027-01-10",
+     "price": 40.06,
+     "out": "2027-01-14",
      "in": "2027-01-17"
     },
     {
-     "dest": "MRS",
-     "city": "Marseille",
+     "dest": "CAG",
+     "city": "Cagliari",
+     "country": "Italie",
+     "price": 40.98,
+     "out": "2027-01-08",
+     "in": "2027-01-14"
+    },
+    {
+     "dest": "PGF",
+     "city": "Perpignan",
      "country": "France",
      "price": 40.98,
-     "out": "2027-01-05",
-     "in": "2027-01-12"
+     "out": "2027-01-11",
+     "in": "2027-01-15"
     },
     {
      "dest": "ESU",
      "city": "Essaouira",
      "country": "Maroc",
      "price": 41.98,
-     "out": "2027-01-17",
-     "in": "2027-01-21"
+     "out": "2027-01-12",
+     "in": "2027-01-19"
     },
     {
-     "dest": "SOF",
-     "city": "Sofia",
-     "country": "Bulgarie",
-     "price": 41.98,
-     "out": "2027-01-22",
-     "in": "2027-01-24"
-    },
-    {
-     "dest": "CAG",
-     "city": "Cagliari",
-     "country": "Italie",
+     "dest": "PMI",
+     "city": "Palma",
+     "country": "Espagne",
      "price": 42.98,
-     "out": "2027-01-08",
-     "in": "2027-01-14"
+     "out": "2027-01-18",
+     "in": "2027-01-22"
     },
     {
      "dest": "BCN",
      "city": "Barcelone",
      "country": "Espagne",
      "price": 43.98,
-     "out": "2027-01-15",
+     "out": "2027-01-16",
      "in": "2027-01-21"
-    },
-    {
-     "dest": "PMI",
-     "city": "Palma",
-     "country": "Espagne",
-     "price": 43.98,
-     "out": "2027-01-18",
-     "in": "2027-01-22"
     },
     {
      "dest": "WAW",
      "city": "Varsovie",
      "country": "Pologne",
-     "price": 43.98,
-     "out": "2027-01-14",
+     "price": 44.79,
+     "out": "2027-01-11",
      "in": "2027-01-18"
     },
     {
-     "dest": "SUF",
-     "city": "Lamezia",
-     "country": "Italie",
-     "price": 44.62,
-     "out": "2027-01-29",
-     "in": "2027-01-31"
-    },
-    {
-     "dest": "PMO",
-     "city": "Palerme",
-     "country": "Italie",
-     "price": 44.98,
-     "out": "2027-01-25",
-     "in": "2027-02-01"
-    },
-    {
-     "dest": "PGF",
-     "city": "Perpignan",
-     "country": "France",
+     "dest": "FAO",
+     "city": "Faro",
+     "country": "Portugal",
      "price": 44.98,
      "out": "2027-01-11",
+     "in": "2027-01-18"
+    },
+    {
+     "dest": "RAK",
+     "city": "Marrakech",
+     "country": "Maroc",
+     "price": 45.98,
+     "out": "2027-01-12",
      "in": "2027-01-15"
     },
     {
-     "dest": "GRO",
-     "city": "Girona",
-     "country": "Espagne",
-     "price": 46.78,
-     "out": "2027-01-18",
+     "dest": "BDS",
+     "city": "Brindisi",
+     "country": "Italie",
+     "price": 45.98,
+     "out": "2027-01-15",
      "in": "2027-01-22"
     },
     {
      "dest": "TNG",
      "city": "Tanger",
      "country": "Maroc",
-     "price": 46.78,
+     "price": 46.88,
      "out": "2027-01-16",
      "in": "2027-01-19"
     },
@@ -872,54 +880,30 @@
      "city": "Kaunas",
      "country": "Lituanie",
      "price": 46.98,
-     "out": "2027-01-15",
-     "in": "2027-01-17"
-    },
-    {
-     "dest": "RAK",
-     "city": "Marrakech",
-     "country": "Maroc",
-     "price": 47.98,
-     "out": "2027-01-12",
-     "in": "2027-01-15"
-    },
-    {
-     "dest": "BDS",
-     "city": "Brindisi",
-     "country": "Italie",
-     "price": 47.98,
-     "out": "2027-01-15",
-     "in": "2027-01-17"
-    },
-    {
-     "dest": "FAO",
-     "city": "Faro",
-     "country": "Portugal",
-     "price": 47.98,
-     "out": "2027-01-11",
-     "in": "2027-01-18"
-    },
-    {
-     "dest": "BRI",
-     "city": "Bari",
-     "country": "Italie",
-     "price": 48.48,
-     "out": "2027-01-17",
+     "out": "2027-01-22",
      "in": "2027-01-24"
     },
     {
-     "dest": "KRK",
-     "city": "Cracovie",
-     "country": "Pologne",
-     "price": 48.98,
-     "out": "2027-01-16",
+     "dest": "GRO",
+     "city": "Girona",
+     "country": "Espagne",
+     "price": 47.51,
+     "out": "2027-01-18",
      "in": "2027-01-22"
     },
     {
      "dest": "FEZ",
      "city": "Fes",
      "country": "Maroc",
-     "price": 49.18,
+     "price": 47.59,
+     "out": "2027-01-11",
+     "in": "2027-01-18"
+    },
+    {
+     "dest": "PMO",
+     "city": "Palerme",
+     "country": "Italie",
+     "price": 47.98,
      "out": "2027-01-11",
      "in": "2027-01-18"
     },
@@ -927,81 +911,129 @@
      "dest": "PSA",
      "city": "Pise",
      "country": "Italie",
-     "price": 50.34,
-     "out": "2027-01-15",
-     "in": "2027-01-22"
+     "price": 47.98,
+     "out": "2027-01-22",
+     "in": "2027-01-24"
+    },
+    {
+     "dest": "KRK",
+     "city": "Cracovie",
+     "country": "Pologne",
+     "price": 48.45,
+     "out": "2027-01-11",
+     "in": "2027-01-16"
     },
     {
      "dest": "TTU",
      "city": "Tétouan",
      "country": "Maroc",
-     "price": 50.65,
+     "price": 49.65,
      "out": "2027-01-18",
      "in": "2027-01-25"
-    },
-    {
-     "dest": "RBA",
-     "city": "Rabat",
-     "country": "Maroc",
-     "price": 51.69,
-     "out": "2027-01-19",
-     "in": "2027-01-26"
-    },
-    {
-     "dest": "AGP",
-     "city": "Malaga",
-     "country": "Espagne",
-     "price": 51.98,
-     "out": "2027-01-14",
-     "in": "2027-01-20"
-    },
-    {
-     "dest": "VLC",
-     "city": "Valence",
-     "country": "Espagne",
-     "price": 52.58,
-     "out": "2027-01-11",
-     "in": "2027-01-16"
-    },
-    {
-     "dest": "CTA",
-     "city": "Catane",
-     "country": "Italie",
-     "price": 52.91,
-     "out": "2027-01-11",
-     "in": "2027-01-17"
-    },
-    {
-     "dest": "BZR",
-     "city": "Béziers",
-     "country": "France",
-     "price": 52.98,
-     "out": "2027-01-10",
-     "in": "2027-01-15"
-    },
-    {
-     "dest": "TLS",
-     "city": "Toulouse",
-     "country": "France",
-     "price": 52.98,
-     "out": "2027-01-19",
-     "in": "2027-01-22"
     },
     {
      "dest": "PRG",
      "city": "Prague",
      "country": "République tchèque",
-     "price": 52.98,
+     "price": 49.98,
      "out": "2027-01-11",
      "in": "2027-01-18"
+    },
+    {
+     "dest": "BZR",
+     "city": "Béziers",
+     "country": "France",
+     "price": 50.15,
+     "out": "2027-01-10",
+     "in": "2027-01-15"
+    },
+    {
+     "dest": "CTA",
+     "city": "Catane",
+     "country": "Italie",
+     "price": 50.98,
+     "out": "2027-01-15",
+     "in": "2027-01-22"
+    },
+    {
+     "dest": "TLS",
+     "city": "Toulouse",
+     "country": "France",
+     "price": 50.98,
+     "out": "2027-01-19",
+     "in": "2027-01-22"
+    },
+    {
+     "dest": "BRI",
+     "city": "Bari",
+     "country": "Italie",
+     "price": 51.23,
+     "out": "2027-01-17",
+     "in": "2027-01-24"
     },
     {
      "dest": "NDR",
      "city": "Nador",
      "country": "Maroc",
-     "price": 53.48,
-     "out": "2027-01-25",
-     "in": "2027-01-28"
+     "price": 52.18,
+     "out": "2027-01-19",
+     "in": "2027-01-25"
+    },
+    {
+     "dest": "OPO",
+     "city": "Porto",
+     "country": "Portugal",
+     "price": 52.42,
+     "out": "2027-01-15",
+     "in": "2027-01-22"
+    },
+    {
+     "dest": "RBA",
+     "city": "Rabat",
+     "country": "Maroc",
+     "price": 52.78,
+     "out": "2027-01-20",
+     "in": "2027-01-27"
+    },
+    {
+     "dest": "AGP",
+     "city": "Malaga",
+     "country": "Espagne",
+     "price": 52.98,
+     "out": "2027-01-14",
+     "in": "2027-01-20"
+    },
+    {
+     "dest": "SKG",
+     "city": "Thessalonique",
+     "country": "Grèce",
+     "price": 52.98,
+     "out": "2027-01-16",
+     "in": "2027-01-23"
+    },
+    {
+     "dest": "VLC",
+     "city": "Valence",
+     "country": "Espagne",
+     "price": 53.07,
+     "out": "2027-01-11",
+     "in": "2027-01-16"
+    },
+    {
+     "dest": "AGA",
+     "city": "Agadir",
+     "country": "Maroc",
+     "price": 53.98,
+     "out": "2027-01-14",
+     "in": "2027-01-21"
+    },
+    {
+     "dest": "ATH",
+     "city": "Athènes",
+     "country": "Grèce",
+     "price": 53.98,
+     "out": "2027-01-14",
+     "in": "2027-01-21"
     },
     {
      "dest": "OTP",
@@ -1012,22 +1044,6 @@
      "in": "2027-02-05"
     },
     {
-     "dest": "SKG",
-     "city": "Thessalonique",
-     "country": "Grèce",
-     "price": 54.98,
-     "out": "2027-01-16",
-     "in": "2027-01-23"
-    },
-    {
-     "dest": "AGA",
-     "city": "Agadir",
-     "country": "Maroc",
-     "price": 55.81,
-     "out": "2027-01-14",
-     "in": "2027-01-19"
-    },
-    {
      "dest": "LIS",
      "city": "Lisbonne",
      "country": "Portugal",
@@ -1036,20 +1052,12 @@
      "in": "2027-01-16"
     },
     {
-     "dest": "ATH",
-     "city": "Athènes",
-     "country": "Grèce",
-     "price": 56.98,
-     "out": "2027-01-14",
-     "in": "2027-01-21"
-    },
-    {
-     "dest": "OPO",
-     "city": "Porto",
+     "dest": "FNC",
+     "city": "Funchal",
      "country": "Portugal",
-     "price": 57.98,
-     "out": "2027-01-28",
-     "in": "2027-02-01"
+     "price": 55.98,
+     "out": "2027-01-11",
+     "in": "2027-01-18"
     },
     {
      "dest": "SVQ",
@@ -1068,26 +1076,10 @@
      "in": "2027-01-20"
     },
     {
-     "dest": "ALC",
-     "city": "Alicante",
-     "country": "Espagne",
-     "price": 61.62,
-     "out": "2027-01-12",
-     "in": "2027-01-17"
-    },
-    {
      "dest": "RIX",
      "city": "Riga",
      "country": "Lettonie",
-     "price": 61.92,
-     "out": "2027-01-23",
-     "in": "2027-01-30"
-    },
-    {
-     "dest": "FNC",
-     "city": "Funchal",
-     "country": "Portugal",
-     "price": 61.98,
+     "price": 59.84,
      "out": "2027-01-11",
      "in": "2027-01-18"
     },
@@ -1095,15 +1087,23 @@
      "dest": "MAD",
      "city": "Madrid",
      "country": "Espagne",
-     "price": 62.98,
+     "price": 59.98,
      "out": "2027-01-15",
-     "in": "2027-01-22"
+     "in": "2027-01-18"
+    },
+    {
+     "dest": "ALC",
+     "city": "Alicante",
+     "country": "Espagne",
+     "price": 61.14,
+     "out": "2027-01-12",
+     "in": "2027-01-17"
     },
     {
      "dest": "HEL",
      "city": "Helsinki",
      "country": "Finlande",
-     "price": 64.34,
+     "price": 62.34,
      "out": "2027-01-16",
      "in": "2027-01-18"
     },
@@ -1111,39 +1111,39 @@
      "dest": "FUE",
      "city": "Fuerteventura",
      "country": "Espagne",
-     "price": 66.98,
+     "price": 65.98,
      "out": "2027-01-16",
      "in": "2027-01-19"
-    },
-    {
-     "dest": "ACE",
-     "city": "Lanzarote",
-     "country": "Espagne",
-     "price": 73.98,
-     "out": "2027-01-19",
-     "in": "2027-01-26"
     },
     {
      "dest": "LPA",
      "city": "Grande Canarie",
      "country": "Espagne",
-     "price": 78.94,
+     "price": 69.87,
      "out": "2027-01-13",
      "in": "2027-01-20"
+    },
+    {
+     "dest": "ACE",
+     "city": "Lanzarote",
+     "country": "Espagne",
+     "price": 70.98,
+     "out": "2027-01-19",
+     "in": "2027-01-26"
     },
     {
      "dest": "TFS",
      "city": "Tenerife",
      "country": "Espagne",
-     "price": 80.98,
-     "out": "2027-01-07",
-     "in": "2027-01-14"
+     "price": 78.98,
+     "out": "2027-01-09",
+     "in": "2027-01-16"
     },
     {
      "dest": "NAP",
      "city": "Naples",
      "country": "Italie",
-     "price": 84.65,
+     "price": 88.98,
      "out": "2027-01-14",
      "in": "2027-01-21"
     },
@@ -1151,7 +1151,7 @@
      "dest": "RVN",
      "city": "Rovaniemi",
      "country": "Finlande",
-     "price": 166.98,
+     "price": 157.98,
      "out": "2027-01-14",
      "in": "2027-01-16"
     },
@@ -1159,7 +1159,7 @@
      "dest": "CDT",
      "city": "Castellon",
      "country": "Espagne",
-     "price": 189.48,
+     "price": 206.62,
      "out": "2027-01-01",
      "in": "2027-01-03"
     }
@@ -1169,9 +1169,9 @@
      "dest": "WRO",
      "city": "Wroclaw",
      "country": "Pologne",
-     "price": 38.5,
-     "out": "2027-02-01",
-     "in": "2027-02-08"
+     "price": 39.74,
+     "out": "2027-02-13",
+     "in": "2027-02-20"
     },
     {
      "dest": "AOI",
@@ -1194,8 +1194,8 @@
      "city": "Pescara",
      "country": "Italie",
      "price": 39.98,
-     "out": "2027-02-04",
-     "in": "2027-02-06"
+     "out": "2027-02-16",
+     "in": "2027-02-23"
     },
     {
      "dest": "CIA",
@@ -1241,7 +1241,7 @@
      "dest": "SUF",
      "city": "Lamezia",
      "country": "Italie",
-     "price": 40.98,
+     "price": 41.98,
      "out": "2027-02-05",
      "in": "2027-02-12"
     },
@@ -1249,7 +1249,7 @@
      "dest": "TRN",
      "city": "Turin",
      "country": "Italie",
-     "price": 42.98,
+     "price": 41.98,
      "out": "2027-02-14",
      "in": "2027-02-16"
     },
@@ -1257,7 +1257,7 @@
      "dest": "TIA",
      "city": "Tirana",
      "country": "Albanie",
-     "price": 42.98,
+     "price": 41.98,
      "out": "2027-02-13",
      "in": "2027-02-19"
     },
@@ -1273,7 +1273,7 @@
      "dest": "ZAG",
      "city": "Zagreb",
      "country": "Croatie",
-     "price": 44.98,
+     "price": 43.98,
      "out": "2027-02-21",
      "in": "2027-02-27"
     },
@@ -1294,28 +1294,36 @@
      "in": "2027-02-20"
     },
     {
+     "dest": "CLJ",
+     "city": "Cluj",
+     "country": "Roumanie",
+     "price": 45.98,
+     "out": "2027-02-01",
+     "in": "2027-02-04"
+    },
+    {
+     "dest": "AGP",
+     "city": "Malaga",
+     "country": "Espagne",
+     "price": 47.98,
+     "out": "2027-02-12",
+     "in": "2027-02-19"
+    },
+    {
      "dest": "PSA",
      "city": "Pise",
      "country": "Italie",
-     "price": 46.98,
+     "price": 47.98,
      "out": "2027-02-05",
      "in": "2027-02-11"
     },
     {
-     "dest": "CLJ",
-     "city": "Cluj",
-     "country": "Roumanie",
-     "price": 46.98,
-     "out": "2027-02-01",
-     "in": "2027-02-06"
-    },
-    {
-     "dest": "ESU",
-     "city": "Essaouira",
-     "country": "Maroc",
-     "price": 47.98,
-     "out": "2027-02-14",
-     "in": "2027-02-16"
+     "dest": "CAG",
+     "city": "Cagliari",
+     "country": "Italie",
+     "price": 48.39,
+     "out": "2027-02-12",
+     "in": "2027-02-19"
     },
     {
      "dest": "KRK",
@@ -1326,12 +1334,12 @@
      "in": "2027-02-20"
     },
     {
-     "dest": "AGP",
-     "city": "Malaga",
-     "country": "Espagne",
+     "dest": "ESU",
+     "city": "Essaouira",
+     "country": "Maroc",
      "price": 48.98,
-     "out": "2027-02-12",
-     "in": "2027-02-19"
+     "out": "2027-02-14",
+     "in": "2027-02-16"
     },
     {
      "dest": "EDI",
@@ -1342,26 +1350,10 @@
      "in": "2027-02-17"
     },
     {
-     "dest": "BUD",
-     "city": "Budapest",
-     "country": "Hongrie",
-     "price": 49.98,
-     "out": "2027-02-14",
-     "in": "2027-02-21"
-    },
-    {
-     "dest": "CAG",
-     "city": "Cagliari",
-     "country": "Italie",
-     "price": 50.39,
-     "out": "2027-02-12",
-     "in": "2027-02-19"
-    },
-    {
      "dest": "SOF",
      "city": "Sofia",
      "country": "Bulgarie",
-     "price": 50.62,
+     "price": 49.62,
      "out": "2027-02-15",
      "in": "2027-02-22"
     },
@@ -1369,7 +1361,7 @@
      "dest": "BDS",
      "city": "Brindisi",
      "country": "Italie",
-     "price": 50.65,
+     "price": 49.65,
      "out": "2027-02-14",
      "in": "2027-02-21"
     },
@@ -1377,7 +1369,7 @@
      "dest": "VIT",
      "city": "Vitoria-Gasteiz",
      "country": "Espagne",
-     "price": 50.98,
+     "price": 49.98,
      "out": "2027-02-19",
      "in": "2027-02-22"
     },
@@ -1385,25 +1377,41 @@
      "dest": "NDR",
      "city": "Nador",
      "country": "Maroc",
-     "price": 50.98,
+     "price": 49.98,
      "out": "2027-02-16",
      "in": "2027-02-23"
     },
     {
-     "dest": "MLA",
-     "city": "Malte",
-     "country": "Malte",
-     "price": 50.98,
-     "out": "2027-02-02",
-     "in": "2027-02-09"
+     "dest": "BUD",
+     "city": "Budapest",
+     "country": "Hongrie",
+     "price": 49.98,
+     "out": "2027-02-13",
+     "in": "2027-02-19"
+    },
+    {
+     "dest": "WAW",
+     "city": "Varsovie",
+     "country": "Pologne",
+     "price": 50.43,
+     "out": "2027-02-01",
+     "in": "2027-02-08"
     },
     {
      "dest": "BCN",
      "city": "Barcelone",
      "country": "Espagne",
-     "price": 51.98,
+     "price": 50.98,
      "out": "2027-02-15",
      "in": "2027-02-21"
+    },
+    {
+     "dest": "RBA",
+     "city": "Rabat",
+     "country": "Maroc",
+     "price": 50.98,
+     "out": "2027-02-15",
+     "in": "2027-02-17"
     },
     {
      "dest": "CTA",
@@ -1414,28 +1422,20 @@
      "in": "2027-02-19"
     },
     {
-     "dest": "RBA",
-     "city": "Rabat",
-     "country": "Maroc",
+     "dest": "PMO",
+     "city": "Palerme",
+     "country": "Italie",
      "price": 52.98,
-     "out": "2027-02-15",
-     "in": "2027-02-17"
+     "out": "2027-02-13",
+     "in": "2027-02-15"
     },
     {
-     "dest": "OPO",
-     "city": "Porto",
-     "country": "Portugal",
+     "dest": "MLA",
+     "city": "Malte",
+     "country": "Malte",
      "price": 52.98,
-     "out": "2027-02-15",
-     "in": "2027-02-22"
-    },
-    {
-     "dest": "WAW",
-     "city": "Varsovie",
-     "country": "Pologne",
-     "price": 53.31,
-     "out": "2027-02-01",
-     "in": "2027-02-04"
+     "out": "2027-02-02",
+     "in": "2027-02-09"
     },
     {
      "dest": "ARN",
@@ -1446,6 +1446,14 @@
      "in": "2027-02-18"
     },
     {
+     "dest": "OPO",
+     "city": "Porto",
+     "country": "Portugal",
+     "price": 53.98,
+     "out": "2027-02-15",
+     "in": "2027-02-19"
+    },
+    {
      "dest": "BRI",
      "city": "Bari",
      "country": "Italie",
@@ -1454,34 +1462,10 @@
      "in": "2027-02-08"
     },
     {
-     "dest": "PMO",
-     "city": "Palerme",
-     "country": "Italie",
-     "price": 54.98,
-     "out": "2027-02-13",
-     "in": "2027-02-15"
-    },
-    {
-     "dest": "AGA",
-     "city": "Agadir",
-     "country": "Maroc",
-     "price": 55.98,
-     "out": "2027-02-15",
-     "in": "2027-02-21"
-    },
-    {
-     "dest": "CDT",
-     "city": "Castellon",
-     "country": "Espagne",
-     "price": 56.98,
-     "out": "2027-02-12",
-     "in": "2027-02-19"
-    },
-    {
      "dest": "FEZ",
      "city": "Fes",
      "country": "Maroc",
-     "price": 56.98,
+     "price": 55.98,
      "out": "2027-02-02",
      "in": "2027-02-09"
     },
@@ -1489,7 +1473,7 @@
      "dest": "RAK",
      "city": "Marrakech",
      "country": "Maroc",
-     "price": 56.98,
+     "price": 55.98,
      "out": "2027-02-15",
      "in": "2027-02-18"
     },
@@ -1497,7 +1481,7 @@
      "dest": "GRO",
      "city": "Girona",
      "country": "Espagne",
-     "price": 57.98,
+     "price": 56.98,
      "out": "2027-02-13",
      "in": "2027-02-20"
     },
@@ -1505,9 +1489,17 @@
      "dest": "TNG",
      "city": "Tanger",
      "country": "Maroc",
-     "price": 57.98,
+     "price": 56.98,
      "out": "2027-02-15",
      "in": "2027-02-22"
+    },
+    {
+     "dest": "CDT",
+     "city": "Castellon",
+     "country": "Espagne",
+     "price": 57.98,
+     "out": "2027-02-12",
+     "in": "2027-02-19"
     },
     {
      "dest": "BZR",
@@ -1516,6 +1508,22 @@
      "price": 57.98,
      "out": "2027-02-05",
      "in": "2027-02-12"
+    },
+    {
+     "dest": "VIE",
+     "city": "Vienna",
+     "country": "Autriche",
+     "price": 58.7,
+     "out": "2027-02-01",
+     "in": "2027-02-07"
+    },
+    {
+     "dest": "AGA",
+     "city": "Agadir",
+     "country": "Maroc",
+     "price": 58.98,
+     "out": "2027-02-15",
+     "in": "2027-02-21"
     },
     {
      "dest": "TLS",
@@ -1531,15 +1539,15 @@
      "country": "Maroc",
      "price": 59.98,
      "out": "2027-02-14",
-     "in": "2027-02-21"
+     "in": "2027-02-19"
     },
     {
-     "dest": "VIE",
-     "city": "Vienna",
-     "country": "Autriche",
-     "price": 60.86,
-     "out": "2027-02-01",
-     "in": "2027-02-07"
+     "dest": "ALC",
+     "city": "Alicante",
+     "country": "Espagne",
+     "price": 61.98,
+     "out": "2027-02-02",
+     "in": "2027-02-04"
     },
     {
      "dest": "VLC",
@@ -1550,34 +1558,34 @@
      "in": "2027-02-19"
     },
     {
-     "dest": "MAD",
-     "city": "Madrid",
-     "country": "Espagne",
-     "price": 62.55,
-     "out": "2027-02-18",
-     "in": "2027-02-20"
-    },
-    {
      "dest": "KUN",
      "city": "Kaunas",
      "country": "Lituanie",
-     "price": 63.86,
+     "price": 62.86,
      "out": "2027-02-05",
      "in": "2027-02-07"
     },
     {
-     "dest": "ALC",
-     "city": "Alicante",
+     "dest": "MAD",
+     "city": "Madrid",
      "country": "Espagne",
-     "price": 63.98,
-     "out": "2027-02-02",
+     "price": 63.35,
+     "out": "2027-02-18",
+     "in": "2027-02-20"
+    },
+    {
+     "dest": "PGF",
+     "city": "Perpignan",
+     "country": "France",
+     "price": 65.98,
+     "out": "2027-02-01",
      "in": "2027-02-08"
     },
     {
      "dest": "FAO",
      "city": "Faro",
      "country": "Portugal",
-     "price": 64.18,
+     "price": 66.18,
      "out": "2027-02-01",
      "in": "2027-02-04"
     },
@@ -1590,12 +1598,12 @@
      "in": "2027-02-20"
     },
     {
-     "dest": "PGF",
-     "city": "Perpignan",
-     "country": "France",
-     "price": 66.98,
-     "out": "2027-02-01",
-     "in": "2027-02-08"
+     "dest": "PMI",
+     "city": "Palma",
+     "country": "Espagne",
+     "price": 67.98,
+     "out": "2027-02-15",
+     "in": "2027-02-22"
     },
     {
      "dest": "OTP",
@@ -1606,18 +1614,10 @@
      "in": "2027-02-11"
     },
     {
-     "dest": "PMI",
-     "city": "Palma",
-     "country": "Espagne",
-     "price": 69.98,
-     "out": "2027-02-15",
-     "in": "2027-02-22"
-    },
-    {
      "dest": "RIX",
      "city": "Riga",
      "country": "Lettonie",
-     "price": 70.12,
+     "price": 69.12,
      "out": "2027-02-15",
      "in": "2027-02-20"
     },
@@ -1625,9 +1625,9 @@
      "dest": "LIS",
      "city": "Lisbonne",
      "country": "Portugal",
-     "price": 70.42,
+     "price": 70.87,
      "out": "2027-02-17",
-     "in": "2027-02-24"
+     "in": "2027-02-20"
     },
     {
      "dest": "BTS",
@@ -1638,58 +1638,58 @@
      "in": "2027-02-07"
     },
     {
-     "dest": "BIQ",
-     "city": "Biarritz",
-     "country": "France",
-     "price": 72.19,
-     "out": "2027-02-05",
-     "in": "2027-02-07"
-    },
-    {
      "dest": "PRG",
      "city": "Prague",
      "country": "République tchèque",
-     "price": 72.98,
+     "price": 73.98,
      "out": "2027-02-15",
      "in": "2027-02-22"
     },
     {
-     "dest": "ACE",
-     "city": "Lanzarote",
-     "country": "Espagne",
-     "price": 73.98,
-     "out": "2027-02-16",
-     "in": "2027-02-23"
-    },
-    {
-     "dest": "SVQ",
-     "city": "Séville",
-     "country": "Espagne",
-     "price": 79.85,
-     "out": "2027-02-14",
-     "in": "2027-02-19"
+     "dest": "BIQ",
+     "city": "Biarritz",
+     "country": "France",
+     "price": 74.9,
+     "out": "2027-02-05",
+     "in": "2027-02-12"
     },
     {
      "dest": "SKG",
      "city": "Thessalonique",
      "country": "Grèce",
-     "price": 80.22,
+     "price": 79.22,
      "out": "2027-02-01",
      "in": "2027-02-06"
+    },
+    {
+     "dest": "ACE",
+     "city": "Lanzarote",
+     "country": "Espagne",
+     "price": 81.98,
+     "out": "2027-02-16",
+     "in": "2027-02-23"
     },
     {
      "dest": "ATH",
      "city": "Athènes",
      "country": "Grèce",
-     "price": 84.88,
-     "out": "2027-02-02",
-     "in": "2027-02-04"
+     "price": 84.98,
+     "out": "2027-02-13",
+     "in": "2027-02-16"
+    },
+    {
+     "dest": "SVQ",
+     "city": "Séville",
+     "country": "Espagne",
+     "price": 85.92,
+     "out": "2027-02-14",
+     "in": "2027-02-21"
     },
     {
      "dest": "HEL",
      "city": "Helsinki",
      "country": "Finlande",
-     "price": 101.06,
+     "price": 94.14,
      "out": "2027-02-15",
      "in": "2027-02-22"
     },
@@ -1697,60 +1697,52 @@
      "dest": "FNC",
      "city": "Funchal",
      "country": "Portugal",
-     "price": 103.98,
+     "price": 102.98,
      "out": "2027-02-15",
      "in": "2027-02-19"
-    },
-    {
-     "dest": "NAP",
-     "city": "Naples",
-     "country": "Italie",
-     "price": 109.98,
-     "out": "2027-02-14",
-     "in": "2027-02-18"
     },
     {
      "dest": "TFS",
      "city": "Tenerife",
      "country": "Espagne",
-     "price": 110.23,
+     "price": 109.43,
      "out": "2027-02-11",
-     "in": "2027-02-17"
-    },
-    {
-     "dest": "LPA",
-     "city": "Grande Canarie",
-     "country": "Espagne",
-     "price": 114.47,
-     "out": "2027-02-14",
      "in": "2027-02-17"
     },
     {
      "dest": "FUE",
      "city": "Fuerteventura",
      "country": "Espagne",
-     "price": 115.73,
+     "price": 114.68,
      "out": "2027-02-16",
      "in": "2027-02-20"
+    },
+    {
+     "dest": "NAP",
+     "city": "Naples",
+     "country": "Italie",
+     "price": 115.98,
+     "out": "2027-02-14",
+     "in": "2027-02-18"
+    },
+    {
+     "dest": "LPA",
+     "city": "Grande Canarie",
+     "country": "Espagne",
+     "price": 117.47,
+     "out": "2027-02-14",
+     "in": "2027-02-17"
     },
     {
      "dest": "RVN",
      "city": "Rovaniemi",
      "country": "Finlande",
-     "price": 251.98,
+     "price": 257.98,
      "out": "2027-02-04",
      "in": "2027-02-09"
     }
    ],
    "2027-03": [
-    {
-     "dest": "WRO",
-     "city": "Wroclaw",
-     "country": "Pologne",
-     "price": 39.26,
-     "out": "2027-03-08",
-     "in": "2027-03-13"
-    },
     {
      "dest": "MAN",
      "city": "Manchester",
@@ -1760,20 +1752,28 @@
      "in": "2027-03-08"
     },
     {
+     "dest": "WRO",
+     "city": "Wroclaw",
+     "country": "Pologne",
+     "price": 40.07,
+     "out": "2027-03-01",
+     "in": "2027-03-08"
+    },
+    {
+     "dest": "MRS",
+     "city": "Marseille",
+     "country": "France",
+     "price": 40.98,
+     "out": "2027-03-23",
+     "in": "2027-03-25"
+    },
+    {
      "dest": "IAS",
      "city": "IASI",
      "country": "Roumanie",
      "price": 40.98,
      "out": "2027-03-18",
      "in": "2027-03-24"
-    },
-    {
-     "dest": "MRS",
-     "city": "Marseille",
-     "country": "France",
-     "price": 41.98,
-     "out": "2027-03-23",
-     "in": "2027-03-25"
     },
     {
      "dest": "TIA",
@@ -1800,6 +1800,22 @@
      "in": "2027-03-12"
     },
     {
+     "dest": "EDI",
+     "city": "Édimbourg",
+     "country": "Royaume-Uni",
+     "price": 45.16,
+     "out": "2027-03-05",
+     "in": "2027-03-12"
+    },
+    {
+     "dest": "PSR",
+     "city": "Pescara",
+     "country": "Italie",
+     "price": 45.98,
+     "out": "2027-03-14",
+     "in": "2027-03-21"
+    },
+    {
      "dest": "BUD",
      "city": "Budapest",
      "country": "Hongrie",
@@ -1808,44 +1824,20 @@
      "in": "2027-03-12"
     },
     {
-     "dest": "EDI",
-     "city": "Édimbourg",
-     "country": "Royaume-Uni",
-     "price": 45.98,
-     "out": "2027-03-03",
-     "in": "2027-03-10"
+     "dest": "WAW",
+     "city": "Varsovie",
+     "country": "Pologne",
+     "price": 48.98,
+     "out": "2027-03-11",
+     "in": "2027-03-13"
     },
     {
-     "dest": "PSR",
-     "city": "Pescara",
-     "country": "Italie",
-     "price": 46.98,
-     "out": "2027-03-14",
-     "in": "2027-03-21"
-    },
-    {
-     "dest": "CLJ",
-     "city": "Cluj",
-     "country": "Roumanie",
-     "price": 48.8,
-     "out": "2027-03-06",
-     "in": "2027-03-11"
-    },
-    {
-     "dest": "BLQ",
-     "city": "Bologne",
-     "country": "Italie",
+     "dest": "SDR",
+     "city": "Santander",
+     "country": "Espagne",
      "price": 49.28,
-     "out": "2027-03-15",
-     "in": "2027-03-17"
-    },
-    {
-     "dest": "BTS",
-     "city": "Bratislava",
-     "country": "Slovaquie",
-     "price": 49.37,
-     "out": "2027-03-12",
-     "in": "2027-03-14"
+     "out": "2027-03-05",
+     "in": "2027-03-08"
     },
     {
      "dest": "RIX",
@@ -1856,20 +1848,12 @@
      "in": "2027-03-15"
     },
     {
-     "dest": "SUF",
-     "city": "Lamezia",
-     "country": "Italie",
+     "dest": "CLJ",
+     "city": "Cluj",
+     "country": "Roumanie",
      "price": 49.98,
-     "out": "2027-03-12",
-     "in": "2027-03-14"
-    },
-    {
-     "dest": "WAW",
-     "city": "Varsovie",
-     "country": "Pologne",
-     "price": 49.98,
-     "out": "2027-03-11",
-     "in": "2027-03-13"
+     "out": "2027-03-18",
+     "in": "2027-03-25"
     },
     {
      "dest": "SOF",
@@ -1880,20 +1864,12 @@
      "in": "2027-03-15"
     },
     {
-     "dest": "SDR",
-     "city": "Santander",
+     "dest": "VIT",
+     "city": "Vitoria-Gasteiz",
      "country": "Espagne",
-     "price": 50.28,
+     "price": 50.81,
      "out": "2027-03-05",
      "in": "2027-03-08"
-    },
-    {
-     "dest": "AOI",
-     "city": "Ancône",
-     "country": "Italie",
-     "price": 51.28,
-     "out": "2027-03-08",
-     "in": "2027-03-12"
     },
     {
      "dest": "TRN",
@@ -1904,20 +1880,20 @@
      "in": "2027-03-16"
     },
     {
-     "dest": "VIT",
-     "city": "Vitoria-Gasteiz",
-     "country": "Espagne",
-     "price": 51.81,
-     "out": "2027-03-05",
-     "in": "2027-03-08"
-    },
-    {
      "dest": "ORK",
      "city": "Cork",
      "country": "Irlande",
-     "price": 52.28,
-     "out": "2027-03-05",
-     "in": "2027-03-07"
+     "price": 51.75,
+     "out": "2027-03-07",
+     "in": "2027-03-12"
+    },
+    {
+     "dest": "BLQ",
+     "city": "Bologne",
+     "country": "Italie",
+     "price": 52.8,
+     "out": "2027-03-15",
+     "in": "2027-03-17"
     },
     {
      "dest": "ZAG",
@@ -1928,6 +1904,22 @@
      "in": "2027-03-07"
     },
     {
+     "dest": "SUF",
+     "city": "Lamezia",
+     "country": "Italie",
+     "price": 52.98,
+     "out": "2027-03-12",
+     "in": "2027-03-14"
+    },
+    {
+     "dest": "BTS",
+     "city": "Bratislava",
+     "country": "Slovaquie",
+     "price": 53.26,
+     "out": "2027-03-12",
+     "in": "2027-03-14"
+    },
+    {
      "dest": "GRO",
      "city": "Girona",
      "country": "Espagne",
@@ -1936,44 +1928,52 @@
      "in": "2027-03-11"
     },
     {
-     "dest": "PSA",
-     "city": "Pise",
-     "country": "Italie",
-     "price": 53.98,
-     "out": "2027-03-13",
-     "in": "2027-03-18"
+     "dest": "ARN",
+     "city": "Stockholm",
+     "country": "Suède",
+     "price": 54.15,
+     "out": "2027-03-15",
+     "in": "2027-03-20"
     },
     {
      "dest": "DUB",
      "city": "Dublin",
      "country": "Irlande",
-     "price": 54.33,
+     "price": 54.68,
      "out": "2027-03-22",
-     "in": "2027-03-26"
-    },
-    {
-     "dest": "ARN",
-     "city": "Stockholm",
-     "country": "Suède",
-     "price": 54.68,
-     "out": "2027-03-15",
-     "in": "2027-03-20"
-    },
-    {
-     "dest": "BIQ",
-     "city": "Biarritz",
-     "country": "France",
-     "price": 54.68,
-     "out": "2027-03-07",
-     "in": "2027-03-12"
+     "in": "2027-03-27"
     },
     {
      "dest": "BRI",
      "city": "Bari",
      "country": "Italie",
-     "price": 55.3,
+     "price": 54.75,
      "out": "2027-03-15",
      "in": "2027-03-22"
+    },
+    {
+     "dest": "AOI",
+     "city": "Ancône",
+     "country": "Italie",
+     "price": 54.8,
+     "out": "2027-03-08",
+     "in": "2027-03-12"
+    },
+    {
+     "dest": "PSA",
+     "city": "Pise",
+     "country": "Italie",
+     "price": 54.98,
+     "out": "2027-03-13",
+     "in": "2027-03-18"
+    },
+    {
+     "dest": "BIQ",
+     "city": "Biarritz",
+     "country": "France",
+     "price": 55.68,
+     "out": "2027-03-07",
+     "in": "2027-03-12"
     },
     {
      "dest": "OTP",
@@ -1984,20 +1984,28 @@
      "in": "2027-03-11"
     },
     {
-     "dest": "BCN",
-     "city": "Barcelone",
-     "country": "Espagne",
-     "price": 57.82,
-     "out": "2027-03-06",
-     "in": "2027-03-13"
-    },
-    {
      "dest": "TLS",
      "city": "Toulouse",
      "country": "France",
      "price": 57.82,
      "out": "2027-03-06",
      "in": "2027-03-13"
+    },
+    {
+     "dest": "BCN",
+     "city": "Barcelone",
+     "country": "Espagne",
+     "price": 58.26,
+     "out": "2027-03-08",
+     "in": "2027-03-13"
+    },
+    {
+     "dest": "CIA",
+     "city": "Rome",
+     "country": "Italie",
+     "price": 58.94,
+     "out": "2027-03-08",
+     "in": "2027-03-10"
     },
     {
      "dest": "CAG",
@@ -2024,12 +2032,28 @@
      "in": "2027-03-22"
     },
     {
-     "dest": "CIA",
-     "city": "Rome",
+     "dest": "PMO",
+     "city": "Palerme",
      "country": "Italie",
+     "price": 60.98,
+     "out": "2027-03-05",
+     "in": "2027-03-12"
+    },
+    {
+     "dest": "CCF",
+     "city": "Carcassonne",
+     "country": "France",
+     "price": 61.26,
+     "out": "2027-03-28",
+     "in": "2027-04-01"
+    },
+    {
+     "dest": "ALC",
+     "city": "Alicante",
+     "country": "Espagne",
      "price": 61.98,
-     "out": "2027-03-09",
-     "in": "2027-03-11"
+     "out": "2027-03-16",
+     "in": "2027-03-23"
     },
     {
      "dest": "VIE",
@@ -2038,14 +2062,6 @@
      "price": 62.66,
      "out": "2027-03-08",
      "in": "2027-03-14"
-    },
-    {
-     "dest": "PMO",
-     "city": "Palerme",
-     "country": "Italie",
-     "price": 62.98,
-     "out": "2027-03-05",
-     "in": "2027-03-12"
     },
     {
      "dest": "BZR",
@@ -2059,41 +2075,49 @@
      "dest": "FAO",
      "city": "Faro",
      "country": "Portugal",
-     "price": 63.98,
+     "price": 62.98,
      "out": "2027-03-10",
-     "in": "2027-03-17"
+     "in": "2027-03-14"
     },
     {
      "dest": "KRK",
      "city": "Cracovie",
      "country": "Pologne",
-     "price": 63.98,
+     "price": 62.98,
      "out": "2027-03-06",
      "in": "2027-03-13"
-    },
-    {
-     "dest": "CCF",
-     "city": "Carcassonne",
-     "country": "France",
-     "price": 64.26,
-     "out": "2027-03-28",
-     "in": "2027-04-01"
-    },
-    {
-     "dest": "PRG",
-     "city": "Prague",
-     "country": "République tchèque",
-     "price": 64.3,
-     "out": "2027-03-22",
-     "in": "2027-03-28"
     },
     {
      "dest": "MLA",
      "city": "Malte",
      "country": "Malte",
-     "price": 64.98,
+     "price": 62.98,
      "out": "2027-03-15",
      "in": "2027-03-21"
+    },
+    {
+     "dest": "PGF",
+     "city": "Perpignan",
+     "country": "France",
+     "price": 63.44,
+     "out": "2027-03-22",
+     "in": "2027-03-24"
+    },
+    {
+     "dest": "PRG",
+     "city": "Prague",
+     "country": "République tchèque",
+     "price": 65.3,
+     "out": "2027-03-22",
+     "in": "2027-03-27"
+    },
+    {
+     "dest": "MAD",
+     "city": "Madrid",
+     "country": "Espagne",
+     "price": 65.49,
+     "out": "2027-03-06",
+     "in": "2027-03-12"
     },
     {
      "dest": "VLC",
@@ -2115,33 +2139,9 @@
      "dest": "SKG",
      "city": "Thessalonique",
      "country": "Grèce",
-     "price": 65.98,
+     "price": 66.98,
      "out": "2027-03-08",
      "in": "2027-03-15"
-    },
-    {
-     "dest": "PGF",
-     "city": "Perpignan",
-     "country": "France",
-     "price": 65.98,
-     "out": "2027-03-15",
-     "in": "2027-03-19"
-    },
-    {
-     "dest": "MAD",
-     "city": "Madrid",
-     "country": "Espagne",
-     "price": 66.08,
-     "out": "2027-03-06",
-     "in": "2027-03-12"
-    },
-    {
-     "dest": "WMI",
-     "city": "Varsovie",
-     "country": "Pologne",
-     "price": 66.98,
-     "out": "2027-03-29",
-     "in": "2027-04-02"
     },
     {
      "dest": "BDS",
@@ -2152,42 +2152,34 @@
      "in": "2027-03-12"
     },
     {
-     "dest": "ALC",
-     "city": "Alicante",
-     "country": "Espagne",
-     "price": 67.94,
-     "out": "2027-03-16",
-     "in": "2027-03-21"
-    },
-    {
      "dest": "OPO",
      "city": "Porto",
      "country": "Portugal",
-     "price": 69.52,
-     "out": "2027-03-17",
-     "in": "2027-03-22"
-    },
-    {
-     "dest": "CTA",
-     "city": "Catane",
-     "country": "Italie",
-     "price": 70.1,
-     "out": "2027-03-19",
-     "in": "2027-03-23"
+     "price": 69.62,
+     "out": "2027-03-10",
+     "in": "2027-03-12"
     },
     {
      "dest": "KUN",
      "city": "Kaunas",
      "country": "Lituanie",
-     "price": 70.53,
+     "price": 69.74,
      "out": "2027-03-05",
      "in": "2027-03-12"
+    },
+    {
+     "dest": "CTA",
+     "city": "Catane",
+     "country": "Italie",
+     "price": 69.78,
+     "out": "2027-03-19",
+     "in": "2027-03-23"
     },
     {
      "dest": "RAK",
      "city": "Marrakech",
      "country": "Maroc",
-     "price": 70.98,
+     "price": 69.98,
      "out": "2027-03-04",
      "in": "2027-03-11"
     },
@@ -2195,7 +2187,7 @@
      "dest": "AGA",
      "city": "Agadir",
      "country": "Maroc",
-     "price": 71.98,
+     "price": 72.98,
      "out": "2027-03-16",
      "in": "2027-03-18"
     },
@@ -2203,31 +2195,39 @@
      "dest": "LIS",
      "city": "Lisbonne",
      "country": "Portugal",
-     "price": 74.58,
+     "price": 73.58,
      "out": "2027-03-03",
-     "in": "2027-03-09"
-    },
-    {
-     "dest": "FEZ",
-     "city": "Fes",
-     "country": "Maroc",
-     "price": 74.98,
-     "out": "2027-03-02",
      "in": "2027-03-09"
     },
     {
      "dest": "NDR",
      "city": "Nador",
      "country": "Maroc",
-     "price": 75.98,
+     "price": 74.98,
      "out": "2027-03-02",
      "in": "2027-03-08"
+    },
+    {
+     "dest": "WMI",
+     "city": "Varsovie",
+     "country": "Pologne",
+     "price": 74.98,
+     "out": "2027-03-29",
+     "in": "2027-04-02"
+    },
+    {
+     "dest": "FEZ",
+     "city": "Fes",
+     "country": "Maroc",
+     "price": 75.26,
+     "out": "2027-03-09",
+     "in": "2027-03-16"
     },
     {
      "dest": "PMI",
      "city": "Palma",
      "country": "Espagne",
-     "price": 79.54,
+     "price": 78.54,
      "out": "2027-03-13",
      "in": "2027-03-19"
     },
@@ -2235,7 +2235,7 @@
      "dest": "RBA",
      "city": "Rabat",
      "country": "Maroc",
-     "price": 79.98,
+     "price": 78.98,
      "out": "2027-03-14",
      "in": "2027-03-17"
     },
@@ -2243,9 +2243,17 @@
      "dest": "ATH",
      "city": "Athènes",
      "country": "Grèce",
-     "price": 84.17,
-     "out": "2027-03-08",
-     "in": "2027-03-14"
+     "price": 84.88,
+     "out": "2027-03-09",
+     "in": "2027-03-15"
+    },
+    {
+     "dest": "ESU",
+     "city": "Essaouira",
+     "country": "Maroc",
+     "price": 84.98,
+     "out": "2027-03-07",
+     "in": "2027-03-09"
     },
     {
      "dest": "DBV",
@@ -2264,20 +2272,20 @@
      "in": "2027-03-11"
     },
     {
-     "dest": "ESU",
-     "city": "Essaouira",
-     "country": "Maroc",
-     "price": 85.98,
-     "out": "2027-03-07",
-     "in": "2027-03-09"
-    },
-    {
      "dest": "LPA",
      "city": "Grande Canarie",
      "country": "Espagne",
-     "price": 87.98,
+     "price": 86.98,
      "out": "2027-03-07",
      "in": "2027-03-10"
+    },
+    {
+     "dest": "GOA",
+     "city": "Gênes",
+     "country": "Italie",
+     "price": 87.51,
+     "out": "2027-03-30",
+     "in": "2027-04-03"
     },
     {
      "dest": "POZ",
@@ -2286,14 +2294,6 @@
      "price": 87.98,
      "out": "2027-03-29",
      "in": "2027-04-05"
-    },
-    {
-     "dest": "GOA",
-     "city": "Gênes",
-     "country": "Italie",
-     "price": 93.51,
-     "out": "2027-03-30",
-     "in": "2027-04-03"
     },
     {
      "dest": "OUD",
@@ -2307,15 +2307,23 @@
      "dest": "NAP",
      "city": "Naples",
      "country": "Italie",
-     "price": 95.78,
+     "price": 94.78,
      "out": "2027-03-11",
      "in": "2027-03-18"
+    },
+    {
+     "dest": "FNI",
+     "city": "Nîmes",
+     "country": "France",
+     "price": 98.98,
+     "out": "2027-03-29",
+     "in": "2027-04-05"
     },
     {
      "dest": "HEL",
      "city": "Helsinki",
      "country": "Finlande",
-     "price": 97.98,
+     "price": 99.98,
      "out": "2027-03-08",
      "in": "2027-03-15"
     },
@@ -2328,34 +2336,34 @@
      "in": "2027-04-01"
     },
     {
+     "dest": "SVQ",
+     "city": "Séville",
+     "country": "Espagne",
+     "price": 102.93,
+     "out": "2027-03-23",
+     "in": "2027-03-25"
+    },
+    {
      "dest": "TFS",
      "city": "Tenerife",
      "country": "Espagne",
-     "price": 101.98,
+     "price": 103.98,
      "out": "2027-03-10",
      "in": "2027-03-12"
     },
     {
-     "dest": "FNI",
-     "city": "Nîmes",
-     "country": "France",
-     "price": 103.73,
-     "out": "2027-03-29",
-     "in": "2027-04-05"
-    },
-    {
-     "dest": "SVQ",
-     "city": "Séville",
-     "country": "Espagne",
-     "price": 109.93,
-     "out": "2027-03-23",
-     "in": "2027-03-25"
+     "dest": "AHO",
+     "city": "Alghero",
+     "country": "Italie",
+     "price": 109.73,
+     "out": "2027-03-28",
+     "in": "2027-03-30"
     },
     {
      "dest": "TPS",
      "city": "Trapani",
      "country": "Italie",
-     "price": 111.98,
+     "price": 110.98,
      "out": "2027-03-31",
      "in": "2027-04-07"
     },
@@ -2363,9 +2371,25 @@
      "dest": "IBZ",
      "city": "Ibiza",
      "country": "Espagne",
-     "price": 113.98,
+     "price": 114.98,
      "out": "2027-03-31",
      "in": "2027-04-07"
+    },
+    {
+     "dest": "FUE",
+     "city": "Fuerteventura",
+     "country": "Espagne",
+     "price": 115.23,
+     "out": "2027-03-06",
+     "in": "2027-03-09"
+    },
+    {
+     "dest": "TGD",
+     "city": "Podgorica",
+     "country": "Monténégro",
+     "price": 115.33,
+     "out": "2027-03-29",
+     "in": "2027-04-01"
     },
     {
      "dest": "REU",
@@ -2376,28 +2400,12 @@
      "in": "2027-04-02"
     },
     {
-     "dest": "TGD",
-     "city": "Podgorica",
-     "country": "Monténégro",
-     "price": 116.98,
-     "out": "2027-03-29",
-     "in": "2027-04-01"
-    },
-    {
-     "dest": "FUE",
-     "city": "Fuerteventura",
-     "country": "Espagne",
-     "price": 117.11,
-     "out": "2027-03-06",
-     "in": "2027-03-09"
-    },
-    {
-     "dest": "AHO",
-     "city": "Alghero",
-     "country": "Italie",
-     "price": 121.98,
-     "out": "2027-03-28",
-     "in": "2027-03-30"
+     "dest": "ZAD",
+     "city": "Zadar",
+     "country": "Croatie",
+     "price": 117.98,
+     "out": "2027-03-30",
+     "in": "2027-04-03"
     },
     {
      "dest": "FNC",
@@ -2405,23 +2413,15 @@
      "country": "Portugal",
      "price": 124.98,
      "out": "2027-03-08",
-     "in": "2027-03-12"
-    },
-    {
-     "dest": "ZAD",
-     "city": "Zadar",
-     "country": "Croatie",
-     "price": 130.74,
-     "out": "2027-03-31",
-     "in": "2027-04-03"
+     "in": "2027-03-15"
     },
     {
      "dest": "MAH",
      "city": "Minorque",
      "country": "Espagne",
-     "price": 135.98,
+     "price": 129.98,
      "out": "2027-03-29",
-     "in": "2027-04-05"
+     "in": "2027-04-02"
     },
     {
      "dest": "OLB",
@@ -2435,7 +2435,7 @@
      "dest": "CFU",
      "city": "Corfou",
      "country": "Grèce",
-     "price": 146.98,
+     "price": 145.98,
      "out": "2027-03-29",
      "in": "2027-04-01"
     },
@@ -2443,7 +2443,7 @@
      "dest": "SCQ",
      "city": "Saint-Jacques-de-Compostelle",
      "country": "Espagne",
-     "price": 151.98,
+     "price": 149.98,
      "out": "2027-03-31",
      "in": "2027-04-07"
     },
@@ -2451,9 +2451,17 @@
      "dest": "FCO",
      "city": "Rome",
      "country": "Italie",
-     "price": 170.98,
+     "price": 154.58,
      "out": "2027-03-28",
      "in": "2027-04-02"
+    },
+    {
+     "dest": "LEI",
+     "city": "Almería",
+     "country": "Espagne",
+     "price": 165.98,
+     "out": "2027-03-30",
+     "in": "2027-04-01"
     },
     {
      "dest": "FSC",
@@ -2464,12 +2472,12 @@
      "in": "2027-04-02"
     },
     {
-     "dest": "LEI",
-     "city": "Almería",
-     "country": "Espagne",
-     "price": 172.98,
-     "out": "2027-03-30",
-     "in": "2027-04-01"
+     "dest": "PEG",
+     "city": "Pérouse",
+     "country": "Italie",
+     "price": 176.98,
+     "out": "2027-03-31",
+     "in": "2027-04-03"
     },
     {
      "dest": "RVN",
@@ -2480,18 +2488,10 @@
      "in": "2027-03-23"
     },
     {
-     "dest": "PEG",
-     "city": "Pérouse",
-     "country": "Italie",
-     "price": 196.8,
-     "out": "2027-03-31",
-     "in": "2027-04-03"
-    },
-    {
      "dest": "CHQ",
      "city": "Chania",
      "country": "Grèce",
-     "price": 196.83,
+     "price": 204.83,
      "out": "2027-03-28",
      "in": "2027-03-31"
     },
@@ -2499,7 +2499,7 @@
      "dest": "HER",
      "city": "Heraklion",
      "country": "Grèce",
-     "price": 209.98,
+     "price": 208.98,
      "out": "2027-03-30",
      "in": "2027-04-04"
     },
@@ -2507,7 +2507,7 @@
      "dest": "RHO",
      "city": "Rhodes",
      "country": "Grèce",
-     "price": 228.18,
+     "price": 227.18,
      "out": "2027-03-30",
      "in": "2027-04-03"
     }
@@ -2527,7 +2527,7 @@
      "dest": "POZ",
      "city": "Poznań",
      "country": "Pologne",
-     "price": 30.44,
+     "price": 29.98,
      "out": "2026-12-06",
      "in": "2026-12-13"
     },
@@ -2543,9 +2543,9 @@
      "dest": "MAN",
      "city": "Manchester",
      "country": "Royaume-Uni",
-     "price": 35.49,
-     "out": "2026-12-27",
-     "in": "2027-01-03"
+     "price": 35.25,
+     "out": "2026-12-03",
+     "in": "2026-12-06"
     },
     {
      "dest": "PSA",
@@ -2567,41 +2567,17 @@
      "dest": "DUB",
      "city": "Dublin",
      "country": "Irlande",
-     "price": 37.45,
+     "price": 38.98,
      "out": "2026-12-12",
-     "in": "2026-12-15"
-    },
-    {
-     "dest": "FEZ",
-     "city": "Fes",
-     "country": "Maroc",
-     "price": 40.98,
-     "out": "2026-12-05",
-     "in": "2026-12-11"
+     "in": "2026-12-14"
     },
     {
      "dest": "CAG",
      "city": "Cagliari",
      "country": "Italie",
-     "price": 42.08,
+     "price": 41.61,
      "out": "2026-12-12",
      "in": "2026-12-15"
-    },
-    {
-     "dest": "BGY",
-     "city": "Bergamo",
-     "country": "Italie",
-     "price": 42.94,
-     "out": "2026-12-07",
-     "in": "2026-12-14"
-    },
-    {
-     "dest": "CTA",
-     "city": "Catane",
-     "country": "Italie",
-     "price": 42.98,
-     "out": "2026-12-02",
-     "in": "2026-12-09"
     },
     {
      "dest": "SVQ",
@@ -2612,44 +2588,44 @@
      "in": "2026-12-11"
     },
     {
-     "dest": "ALC",
-     "city": "Alicante",
-     "country": "Espagne",
-     "price": 46.98,
-     "out": "2026-12-06",
-     "in": "2026-12-13"
-    },
-    {
      "dest": "EDI",
      "city": "Édimbourg",
      "country": "Royaume-Uni",
-     "price": 49.58,
+     "price": 45.06,
      "out": "2026-12-14",
      "in": "2026-12-21"
     },
     {
-     "dest": "BRI",
-     "city": "Bari",
+     "dest": "BGY",
+     "city": "Bergamo",
      "country": "Italie",
-     "price": 52.13,
-     "out": "2026-12-04",
-     "in": "2026-12-10"
+     "price": 47.58,
+     "out": "2026-12-05",
+     "in": "2026-12-12"
     },
     {
-     "dest": "PFO",
-     "city": "Paphos",
-     "country": "Chypre",
-     "price": 52.86,
-     "out": "2026-12-10",
-     "in": "2026-12-14"
+     "dest": "ALC",
+     "city": "Alicante",
+     "country": "Espagne",
+     "price": 47.98,
+     "out": "2026-12-06",
+     "in": "2026-12-13"
     },
     {
-     "dest": "WRO",
-     "city": "Wroclaw",
-     "country": "Pologne",
-     "price": 53.98,
-     "out": "2026-12-07",
-     "in": "2026-12-14"
+     "dest": "CTA",
+     "city": "Catane",
+     "country": "Italie",
+     "price": 52.28,
+     "out": "2026-12-02",
+     "in": "2026-12-09"
+    },
+    {
+     "dest": "FEZ",
+     "city": "Fes",
+     "country": "Maroc",
+     "price": 54.98,
+     "out": "2026-12-05",
+     "in": "2026-12-12"
     },
     {
      "dest": "MXP",
@@ -2660,100 +2636,124 @@
      "in": "2026-12-13"
     },
     {
-     "dest": "MLA",
-     "city": "Malte",
-     "country": "Malte",
-     "price": 57.65,
-     "out": "2026-12-11",
-     "in": "2026-12-13"
-    },
-    {
-     "dest": "FAO",
-     "city": "Faro",
-     "country": "Portugal",
-     "price": 57.98,
-     "out": "2026-12-10",
-     "in": "2026-12-13"
-    },
-    {
-     "dest": "TNG",
-     "city": "Tanger",
-     "country": "Maroc",
-     "price": 58.12,
-     "out": "2026-12-07",
-     "in": "2026-12-13"
-    },
-    {
      "dest": "VLC",
      "city": "Valence",
      "country": "Espagne",
-     "price": 60.58,
+     "price": 55.4,
      "out": "2026-12-06",
      "in": "2026-12-13"
-    },
-    {
-     "dest": "TIA",
-     "city": "Tirana",
-     "country": "Albanie",
-     "price": 60.98,
-     "out": "2026-12-05",
-     "in": "2026-12-07"
     },
     {
      "dest": "FCO",
      "city": "Rome",
      "country": "Italie",
-     "price": 62.87,
+     "price": 55.84,
      "out": "2026-12-11",
      "in": "2026-12-17"
     },
     {
-     "dest": "BLQ",
-     "city": "Bologne",
-     "country": "Italie",
-     "price": 63.63,
-     "out": "2026-12-11",
-     "in": "2026-12-14"
-    },
-    {
-     "dest": "OPO",
-     "city": "Porto",
-     "country": "Portugal",
-     "price": 65.78,
+     "dest": "WRO",
+     "city": "Wroclaw",
+     "country": "Pologne",
+     "price": 55.98,
      "out": "2026-12-07",
      "in": "2026-12-14"
     },
     {
-     "dest": "RAK",
-     "city": "Marrakech",
+     "dest": "PFO",
+     "city": "Paphos",
+     "country": "Chypre",
+     "price": 56.1,
+     "out": "2026-12-10",
+     "in": "2026-12-14"
+    },
+    {
+     "dest": "TNG",
+     "city": "Tanger",
      "country": "Maroc",
-     "price": 66.98,
-     "out": "2026-12-09",
-     "in": "2026-12-16"
+     "price": 59.98,
+     "out": "2026-12-08",
+     "in": "2026-12-14"
     },
     {
      "dest": "NAP",
      "city": "Naples",
      "country": "Italie",
-     "price": 67.12,
+     "price": 60.59,
      "out": "2026-12-11",
      "in": "2026-12-18"
     },
     {
-     "dest": "NDR",
-     "city": "Nador",
+     "dest": "BRI",
+     "city": "Bari",
+     "country": "Italie",
+     "price": 61.21,
+     "out": "2026-12-04",
+     "in": "2026-12-10"
+    },
+    {
+     "dest": "TIA",
+     "city": "Tirana",
+     "country": "Albanie",
+     "price": 61.98,
+     "out": "2026-12-05",
+     "in": "2026-12-07"
+    },
+    {
+     "dest": "KRK",
+     "city": "Cracovie",
+     "country": "Pologne",
+     "price": 62.17,
+     "out": "2026-12-07",
+     "in": "2026-12-09"
+    },
+    {
+     "dest": "RAK",
+     "city": "Marrakech",
      "country": "Maroc",
-     "price": 69.98,
-     "out": "2026-12-08",
+     "price": 62.98,
+     "out": "2026-12-09",
+     "in": "2026-12-16"
+    },
+    {
+     "dest": "BLQ",
+     "city": "Bologne",
+     "country": "Italie",
+     "price": 63.98,
+     "out": "2026-12-12",
+     "in": "2026-12-14"
+    },
+    {
+     "dest": "FAO",
+     "city": "Faro",
+     "country": "Portugal",
+     "price": 63.98,
+     "out": "2026-12-10",
+     "in": "2026-12-17"
+    },
+    {
+     "dest": "OPO",
+     "city": "Porto",
+     "country": "Portugal",
+     "price": 65.65,
+     "out": "2026-12-10",
      "in": "2026-12-15"
     },
     {
-     "dest": "BCN",
-     "city": "Barcelone",
-     "country": "Espagne",
-     "price": 70.06,
+     "dest": "MLA",
+     "city": "Malte",
+     "country": "Malte",
+     "price": 66.22,
+     "out": "2026-12-11",
+     "in": "2026-12-18"
+    },
+    {
+     "dest": "WMI",
+     "city": "Varsovie",
+     "country": "Pologne",
+     "price": 70.98,
      "out": "2026-12-12",
-     "in": "2026-12-19"
+     "in": "2026-12-17"
     },
     {
      "dest": "SKG",
@@ -2764,90 +2764,66 @@
      "in": "2026-12-11"
     },
     {
-     "dest": "KRK",
-     "city": "Cracovie",
-     "country": "Pologne",
-     "price": 71.12,
-     "out": "2026-12-09",
-     "in": "2026-12-16"
-    },
-    {
-     "dest": "BUD",
-     "city": "Budapest",
-     "country": "Hongrie",
+     "dest": "NDR",
+     "city": "Nador",
+     "country": "Maroc",
      "price": 71.98,
-     "out": "2026-12-05",
-     "in": "2026-12-12"
+     "out": "2026-12-08",
+     "in": "2026-12-15"
     },
     {
-     "dest": "WMI",
-     "city": "Varsovie",
-     "country": "Pologne",
-     "price": 72.51,
-     "out": "2026-12-10",
-     "in": "2026-12-17"
+     "dest": "BCN",
+     "city": "Barcelone",
+     "country": "Espagne",
+     "price": 73.76,
+     "out": "2026-12-12",
+     "in": "2026-12-19"
     },
     {
      "dest": "VIE",
      "city": "Vienna",
      "country": "Autriche",
-     "price": 74.49,
-     "out": "2026-12-06",
+     "price": 77.98,
+     "out": "2026-12-05",
      "in": "2026-12-12"
     },
     {
      "dest": "MAD",
      "city": "Madrid",
      "country": "Espagne",
-     "price": 81.29,
+     "price": 78.58,
      "out": "2026-12-05",
      "in": "2026-12-12"
     },
     {
-     "dest": "ZAG",
-     "city": "Zagreb",
-     "country": "Croatie",
-     "price": 88.54,
-     "out": "2026-12-04",
-     "in": "2026-12-06"
-    },
-    {
-     "dest": "AGA",
-     "city": "Agadir",
-     "country": "Maroc",
-     "price": 90.58,
-     "out": "2026-12-31",
-     "in": "2027-01-07"
+     "dest": "BUD",
+     "city": "Budapest",
+     "country": "Hongrie",
+     "price": 84.98,
+     "out": "2026-12-05",
+     "in": "2026-12-12"
     },
     {
      "dest": "CPH",
      "city": "Copenhagen",
      "country": "Danemark",
-     "price": 90.7,
+     "price": 86.54,
      "out": "2026-12-31",
      "in": "2027-01-07"
     },
     {
-     "dest": "LIS",
-     "city": "Lisbonne",
-     "country": "Portugal",
-     "price": 99.68,
-     "out": "2026-12-03",
-     "in": "2026-12-09"
-    },
-    {
-     "dest": "VNO",
-     "city": "Vilnius",
-     "country": "Lituanie",
-     "price": 102.51,
-     "out": "2026-12-05",
-     "in": "2026-12-12"
+     "dest": "ZAG",
+     "city": "Zagreb",
+     "country": "Croatie",
+     "price": 91.17,
+     "out": "2026-12-04",
+     "in": "2026-12-06"
     },
     {
      "dest": "CLJ",
      "city": "Cluj",
      "country": "Roumanie",
-     "price": 106.15,
+     "price": 104.15,
      "out": "2026-12-07",
      "in": "2026-12-12"
     },
@@ -2855,33 +2831,49 @@
      "dest": "ARN",
      "city": "Stockholm",
      "country": "Suède",
-     "price": 113.96,
+     "price": 107.45,
      "out": "2026-12-14",
      "in": "2026-12-21"
+    },
+    {
+     "dest": "VNO",
+     "city": "Vilnius",
+     "country": "Lituanie",
+     "price": 108.51,
+     "out": "2026-12-05",
+     "in": "2026-12-12"
+    },
+    {
+     "dest": "AGA",
+     "city": "Agadir",
+     "country": "Maroc",
+     "price": 108.58,
+     "out": "2026-12-31",
+     "in": "2027-01-07"
+    },
+    {
+     "dest": "LIS",
+     "city": "Lisbonne",
+     "country": "Portugal",
+     "price": 110.78,
+     "out": "2026-12-03",
+     "in": "2026-12-09"
     },
     {
      "dest": "RBA",
      "city": "Rabat",
      "country": "Maroc",
-     "price": 114.99,
-     "out": "2026-12-31",
-     "in": "2027-01-07"
+     "price": 116.11,
+     "out": "2026-12-07",
+     "in": "2026-12-14"
     },
     {
      "dest": "OTP",
      "city": "Bucarest",
      "country": "Roumanie",
-     "price": 116.3,
-     "out": "2026-12-10",
-     "in": "2026-12-17"
-    },
-    {
-     "dest": "OUD",
-     "city": "Oujda",
-     "country": "Maroc",
-     "price": 132.98,
+     "price": 122.98,
      "out": "2026-12-07",
-     "in": "2026-12-14"
+     "in": "2026-12-11"
     },
     {
      "dest": "IAS",
@@ -2892,15 +2884,39 @@
      "in": "2027-01-01"
     },
     {
+     "dest": "OUD",
+     "city": "Oujda",
+     "country": "Maroc",
+     "price": 137.98,
+     "out": "2026-12-12",
+     "in": "2026-12-19"
+    },
+    {
      "dest": "RVN",
      "city": "Rovaniemi",
      "country": "Finlande",
-     "price": 188.98,
+     "price": 201.98,
      "out": "2026-12-31",
      "in": "2027-01-07"
     }
    ],
    "2027-01": [
+    {
+     "dest": "BGY",
+     "city": "Bergamo",
+     "country": "Italie",
+     "price": 33.98,
+     "out": "2027-01-16",
+     "in": "2027-01-18"
+    },
+    {
+     "dest": "PSA",
+     "city": "Pise",
+     "country": "Italie",
+     "price": 33.98,
+     "out": "2027-01-22",
+     "in": "2027-01-25"
+    },
     {
      "dest": "BHX",
      "city": "Birmingham",
@@ -2914,8 +2930,8 @@
      "city": "Manchester",
      "country": "Royaume-Uni",
      "price": 33.98,
-     "out": "2027-01-25",
-     "in": "2027-01-31"
+     "out": "2027-01-08",
+     "in": "2027-01-10"
     },
     {
      "dest": "ORK",
@@ -2926,28 +2942,20 @@
      "in": "2027-01-22"
     },
     {
-     "dest": "TSF",
-     "city": "Venise",
+     "dest": "MXP",
+     "city": "Milan",
      "country": "Italie",
      "price": 34.98,
      "out": "2027-01-22",
      "in": "2027-01-24"
     },
     {
-     "dest": "MXP",
-     "city": "Milan",
+     "dest": "TSF",
+     "city": "Venise",
      "country": "Italie",
-     "price": 35.98,
-     "out": "2027-01-22",
-     "in": "2027-01-24"
-    },
-    {
-     "dest": "BGY",
-     "city": "Bergamo",
-     "country": "Italie",
-     "price": 36.98,
-     "out": "2027-01-15",
-     "in": "2027-01-17"
+     "price": 34.98,
+     "out": "2027-01-23",
+     "in": "2027-01-30"
     },
     {
      "dest": "DUB",
@@ -2955,55 +2963,63 @@
      "country": "Irlande",
      "price": 36.98,
      "out": "2027-01-27",
-     "in": "2027-02-02"
+     "in": "2027-02-03"
     },
     {
-     "dest": "PSA",
-     "city": "Pise",
+     "dest": "FEZ",
+     "city": "Fes",
+     "country": "Maroc",
+     "price": 37.98,
+     "out": "2027-01-13",
+     "in": "2027-01-20"
+    },
+    {
+     "dest": "POZ",
+     "city": "Poznań",
+     "country": "Pologne",
+     "price": 38.12,
+     "out": "2027-01-15",
+     "in": "2027-01-18"
+    },
+    {
+     "dest": "CTA",
+     "city": "Catane",
      "country": "Italie",
-     "price": 37.75,
-     "out": "2027-01-22",
-     "in": "2027-01-25"
+     "price": 38.98,
+     "out": "2027-01-13",
+     "in": "2027-01-17"
     },
     {
      "dest": "CLJ",
      "city": "Cluj",
      "country": "Roumanie",
      "price": 38.98,
-     "out": "2027-01-18",
+     "out": "2027-01-21",
      "in": "2027-01-23"
     },
     {
-     "dest": "FEZ",
-     "city": "Fes",
+     "dest": "RAK",
+     "city": "Marrakech",
      "country": "Maroc",
      "price": 39.98,
-     "out": "2027-01-25",
-     "in": "2027-01-30"
+     "out": "2027-01-24",
+     "in": "2027-01-28"
     },
     {
-     "dest": "CTA",
-     "city": "Catane",
+     "dest": "NAP",
+     "city": "Naples",
      "country": "Italie",
-     "price": 40.98,
-     "out": "2027-01-13",
-     "in": "2027-01-17"
+     "price": 39.98,
+     "out": "2027-01-23",
+     "in": "2027-01-25"
     },
     {
      "dest": "ZAG",
      "city": "Zagreb",
      "country": "Croatie",
-     "price": 40.98,
+     "price": 40.36,
      "out": "2027-01-22",
      "in": "2027-01-25"
-    },
-    {
-     "dest": "POZ",
-     "city": "Poznań",
-     "country": "Pologne",
-     "price": 41.33,
-     "out": "2027-01-15",
-     "in": "2027-01-18"
     },
     {
      "dest": "NDR",
@@ -3014,91 +3030,75 @@
      "in": "2027-01-22"
     },
     {
-     "dest": "VLC",
-     "city": "Valence",
-     "country": "Espagne",
-     "price": 41.98,
-     "out": "2027-01-29",
-     "in": "2027-02-05"
-    },
-    {
-     "dest": "NAP",
-     "city": "Naples",
-     "country": "Italie",
-     "price": 41.98,
-     "out": "2027-01-23",
-     "in": "2027-01-25"
-    },
-    {
-     "dest": "RAK",
-     "city": "Marrakech",
-     "country": "Maroc",
-     "price": 42.98,
-     "out": "2027-01-24",
-     "in": "2027-01-28"
-    },
-    {
      "dest": "TNG",
      "city": "Tanger",
      "country": "Maroc",
-     "price": 44.98,
-     "out": "2027-01-26",
-     "in": "2027-02-02"
+     "price": 41.98,
+     "out": "2027-01-12",
+     "in": "2027-01-18"
     },
     {
-     "dest": "ARN",
-     "city": "Stockholm",
-     "country": "Suède",
-     "price": 44.98,
-     "out": "2027-01-23",
+     "dest": "ALC",
+     "city": "Alicante",
+     "country": "Espagne",
+     "price": 41.98,
+     "out": "2027-01-30",
+     "in": "2027-02-04"
+    },
+    {
+     "dest": "EDI",
+     "city": "Édimbourg",
+     "country": "Royaume-Uni",
+     "price": 42.65,
+     "out": "2027-01-08",
+     "in": "2027-01-11"
+    },
+    {
+     "dest": "VLC",
+     "city": "Valence",
+     "country": "Espagne",
+     "price": 42.98,
+     "out": "2027-01-22",
+     "in": "2027-01-24"
+    },
+    {
+     "dest": "OTP",
+     "city": "Bucarest",
+     "country": "Roumanie",
+     "price": 43.98,
+     "out": "2027-01-18",
+     "in": "2027-01-22"
+    },
+    {
+     "dest": "WRO",
+     "city": "Wroclaw",
+     "country": "Pologne",
+     "price": 44.21,
+     "out": "2027-01-01",
+     "in": "2027-01-08"
+    },
+    {
+     "dest": "WMI",
+     "city": "Varsovie",
+     "country": "Pologne",
+     "price": 44.3,
+     "out": "2027-01-18",
      "in": "2027-01-25"
+    },
+    {
+     "dest": "BCN",
+     "city": "Barcelone",
+     "country": "Espagne",
+     "price": 44.34,
+     "out": "2027-01-16",
+     "in": "2027-01-18"
     },
     {
      "dest": "BRI",
      "city": "Bari",
      "country": "Italie",
      "price": 44.98,
-     "out": "2027-01-30",
-     "in": "2027-02-02"
-    },
-    {
-     "dest": "WMI",
-     "city": "Varsovie",
-     "country": "Pologne",
-     "price": 45.3,
-     "out": "2027-01-18",
-     "in": "2027-01-25"
-    },
-    {
-     "dest": "BLQ",
-     "city": "Bologne",
-     "country": "Italie",
-     "price": 45.48,
-     "out": "2027-01-30",
-     "in": "2027-02-06"
-    },
-    {
-     "dest": "ALC",
-     "city": "Alicante",
-     "country": "Espagne",
-     "price": 45.65,
-     "out": "2027-01-18",
-     "in": "2027-01-25"
-    },
-    {
-     "dest": "EDI",
-     "city": "Édimbourg",
-     "country": "Royaume-Uni",
-     "price": 45.8,
-     "out": "2027-01-08",
-     "in": "2027-01-11"
-    },
-    {
-     "dest": "CAG",
-     "city": "Cagliari",
-     "country": "Italie",
-     "price": 45.98,
-     "out": "2027-01-18",
+     "out": "2027-01-16",
      "in": "2027-01-22"
     },
     {
@@ -3110,52 +3110,28 @@
      "in": "2027-02-02"
     },
     {
-     "dest": "WRO",
-     "city": "Wroclaw",
+     "dest": "KRK",
+     "city": "Cracovie",
      "country": "Pologne",
-     "price": 46.62,
-     "out": "2027-01-15",
-     "in": "2027-01-22"
-    },
-    {
-     "dest": "BCN",
-     "city": "Barcelone",
-     "country": "Espagne",
-     "price": 47.05,
+     "price": 45.98,
      "out": "2027-01-16",
      "in": "2027-01-18"
     },
     {
-     "dest": "IAS",
-     "city": "IASI",
-     "country": "Roumanie",
-     "price": 47.98,
-     "out": "2027-01-29",
-     "in": "2027-02-05"
+     "dest": "BLQ",
+     "city": "Bologne",
+     "country": "Italie",
+     "price": 46.18,
+     "out": "2027-01-30",
+     "in": "2027-02-06"
     },
     {
      "dest": "OPO",
      "city": "Porto",
      "country": "Portugal",
-     "price": 48.98,
+     "price": 47.98,
      "out": "2027-01-18",
-     "in": "2027-01-25"
-    },
-    {
-     "dest": "BUD",
-     "city": "Budapest",
-     "country": "Hongrie",
-     "price": 49.12,
-     "out": "2027-01-17",
-     "in": "2027-01-22"
-    },
-    {
-     "dest": "AGA",
-     "city": "Agadir",
-     "country": "Maroc",
-     "price": 49.98,
-     "out": "2027-01-26",
-     "in": "2027-01-29"
+     "in": "2027-01-21"
     },
     {
      "dest": "TIA",
@@ -3166,10 +3142,82 @@
      "in": "2027-01-18"
     },
     {
+     "dest": "BUD",
+     "city": "Budapest",
+     "country": "Hongrie",
+     "price": 50.65,
+     "out": "2027-01-17",
+     "in": "2027-01-22"
+    },
+    {
+     "dest": "CAG",
+     "city": "Cagliari",
+     "country": "Italie",
+     "price": 50.98,
+     "out": "2027-01-18",
+     "in": "2027-01-22"
+    },
+    {
+     "dest": "CPH",
+     "city": "Copenhagen",
+     "country": "Danemark",
+     "price": 50.98,
+     "out": "2027-01-21",
+     "in": "2027-01-23"
+    },
+    {
+     "dest": "PFO",
+     "city": "Paphos",
+     "country": "Chypre",
+     "price": 51.39,
+     "out": "2027-01-28",
+     "in": "2027-02-01"
+    },
+    {
+     "dest": "AGA",
+     "city": "Agadir",
+     "country": "Maroc",
+     "price": 51.45,
+     "out": "2027-01-26",
+     "in": "2027-01-29"
+    },
+    {
+     "dest": "LIS",
+     "city": "Lisbonne",
+     "country": "Portugal",
+     "price": 51.67,
+     "out": "2027-01-09",
+     "in": "2027-01-14"
+    },
+    {
+     "dest": "RBA",
+     "city": "Rabat",
+     "country": "Maroc",
+     "price": 51.98,
+     "out": "2027-01-27",
+     "in": "2027-02-03"
+    },
+    {
+     "dest": "ARN",
+     "city": "Stockholm",
+     "country": "Suède",
+     "price": 51.98,
+     "out": "2027-01-18",
+     "in": "2027-01-25"
+    },
+    {
+     "dest": "IAS",
+     "city": "IASI",
+     "country": "Roumanie",
+     "price": 52.84,
+     "out": "2027-01-29",
+     "in": "2027-02-05"
+    },
+    {
      "dest": "SVQ",
      "city": "Séville",
      "country": "Espagne",
-     "price": 50.35,
+     "price": 52.98,
      "out": "2027-01-07",
      "in": "2027-01-14"
     },
@@ -3177,63 +3225,15 @@
      "dest": "FAO",
      "city": "Faro",
      "country": "Portugal",
-     "price": 52.18,
-     "out": "2027-01-21",
-     "in": "2027-01-24"
-    },
-    {
-     "dest": "PFO",
-     "city": "Paphos",
-     "country": "Chypre",
-     "price": 52.38,
-     "out": "2027-01-21",
-     "in": "2027-01-25"
-    },
-    {
-     "dest": "RBA",
-     "city": "Rabat",
-     "country": "Maroc",
-     "price": 53.98,
-     "out": "2027-01-28",
-     "in": "2027-02-03"
-    },
-    {
-     "dest": "CPH",
-     "city": "Copenhagen",
-     "country": "Danemark",
-     "price": 53.98,
-     "out": "2027-01-21",
-     "in": "2027-01-23"
-    },
-    {
-     "dest": "KRK",
-     "city": "Cracovie",
-     "country": "Pologne",
-     "price": 54.04,
-     "out": "2027-01-16",
-     "in": "2027-01-18"
-    },
-    {
-     "dest": "LIS",
-     "city": "Lisbonne",
-     "country": "Portugal",
-     "price": 54.38,
-     "out": "2027-01-22",
-     "in": "2027-01-27"
-    },
-    {
-     "dest": "OTP",
-     "city": "Bucarest",
-     "country": "Roumanie",
-     "price": 54.92,
-     "out": "2027-01-15",
-     "in": "2027-01-22"
+     "price": 52.98,
+     "out": "2027-01-24",
+     "in": "2027-01-31"
     },
     {
      "dest": "MLA",
      "city": "Malte",
      "country": "Malte",
-     "price": 54.98,
+     "price": 55.98,
      "out": "2027-01-15",
      "in": "2027-01-18"
     },
@@ -3241,7 +3241,7 @@
      "dest": "VIE",
      "city": "Vienna",
      "country": "Autriche",
-     "price": 59.98,
+     "price": 57.98,
      "out": "2027-01-29",
      "in": "2027-02-05"
     },
@@ -3249,15 +3249,15 @@
      "dest": "OUD",
      "city": "Oujda",
      "country": "Maroc",
-     "price": 63.98,
-     "out": "2027-01-11",
+     "price": 65.23,
+     "out": "2027-01-09",
      "in": "2027-01-16"
     },
     {
      "dest": "SKG",
      "city": "Thessalonique",
      "country": "Grèce",
-     "price": 67.98,
+     "price": 65.98,
      "out": "2027-01-10",
      "in": "2027-01-17"
     },
@@ -3265,23 +3265,23 @@
      "dest": "MAD",
      "city": "Madrid",
      "country": "Espagne",
-     "price": 68.98,
-     "out": "2027-01-30",
-     "in": "2027-02-01"
+     "price": 70.45,
+     "out": "2027-01-21",
+     "in": "2027-01-23"
     },
     {
      "dest": "VNO",
      "city": "Vilnius",
      "country": "Lituanie",
-     "price": 87.98,
-     "out": "2027-01-30",
-     "in": "2027-02-01"
+     "price": 85.68,
+     "out": "2027-01-11",
+     "in": "2027-01-18"
     },
     {
      "dest": "RVN",
      "city": "Rovaniemi",
      "country": "Finlande",
-     "price": 171.42,
+     "price": 167.42,
      "out": "2027-01-10",
      "in": "2027-01-14"
     }
@@ -3308,8 +3308,8 @@
      "city": "Manchester",
      "country": "Royaume-Uni",
      "price": 39.98,
-     "out": "2027-02-14",
-     "in": "2027-02-20"
+     "out": "2027-02-01",
+     "in": "2027-02-07"
     },
     {
      "dest": "DUB",
@@ -3339,7 +3339,7 @@
      "dest": "PSA",
      "city": "Pise",
      "country": "Italie",
-     "price": 43.98,
+     "price": 42.98,
      "out": "2027-02-06",
      "in": "2027-02-11"
     },
@@ -3347,7 +3347,7 @@
      "dest": "ORK",
      "city": "Cork",
      "country": "Irlande",
-     "price": 44.43,
+     "price": 43.61,
      "out": "2027-02-12",
      "in": "2027-02-14"
     },
@@ -3355,9 +3355,17 @@
      "dest": "TSF",
      "city": "Venise",
      "country": "Italie",
-     "price": 44.78,
+     "price": 43.78,
      "out": "2027-02-13",
      "in": "2027-02-17"
+    },
+    {
+     "dest": "BLQ",
+     "city": "Bologne",
+     "country": "Italie",
+     "price": 43.98,
+     "out": "2027-02-01",
+     "in": "2027-02-06"
     },
     {
      "dest": "CTA",
@@ -3368,20 +3376,20 @@
      "in": "2027-02-21"
     },
     {
+     "dest": "EDI",
+     "city": "Édimbourg",
+     "country": "Royaume-Uni",
+     "price": 44.98,
+     "out": "2027-02-01",
+     "in": "2027-02-05"
+    },
+    {
      "dest": "CLJ",
      "city": "Cluj",
      "country": "Roumanie",
      "price": 44.98,
      "out": "2027-02-01",
      "in": "2027-02-06"
-    },
-    {
-     "dest": "EDI",
-     "city": "Édimbourg",
-     "country": "Royaume-Uni",
-     "price": 45.98,
-     "out": "2027-02-01",
-     "in": "2027-02-05"
     },
     {
      "dest": "TIA",
@@ -3392,18 +3400,10 @@
      "in": "2027-02-08"
     },
     {
-     "dest": "BLQ",
-     "city": "Bologne",
-     "country": "Italie",
-     "price": 46.81,
-     "out": "2027-02-01",
-     "in": "2027-02-06"
-    },
-    {
      "dest": "FEZ",
      "city": "Fes",
      "country": "Maroc",
-     "price": 47.98,
+     "price": 46.98,
      "out": "2027-02-18",
      "in": "2027-02-24"
     },
@@ -3411,15 +3411,15 @@
      "dest": "BCN",
      "city": "Barcelone",
      "country": "Espagne",
-     "price": 48.44,
+     "price": 47.98,
      "out": "2027-02-01",
-     "in": "2027-02-04"
+     "in": "2027-02-06"
     },
     {
      "dest": "FCO",
      "city": "Rome",
      "country": "Italie",
-     "price": 48.98,
+     "price": 47.98,
      "out": "2027-02-04",
      "in": "2027-02-10"
     },
@@ -3448,12 +3448,20 @@
      "in": "2027-02-06"
     },
     {
+     "dest": "PFO",
+     "city": "Paphos",
+     "country": "Chypre",
+     "price": 49.98,
+     "out": "2027-02-01",
+     "in": "2027-02-08"
+    },
+    {
      "dest": "BRI",
      "city": "Bari",
      "country": "Italie",
-     "price": 50.75,
+     "price": 50.3,
      "out": "2027-02-03",
-     "in": "2027-02-09"
+     "in": "2027-02-07"
     },
     {
      "dest": "IAS",
@@ -3464,28 +3472,28 @@
      "in": "2027-02-14"
     },
     {
-     "dest": "CPH",
-     "city": "Copenhagen",
-     "country": "Danemark",
-     "price": 52.98,
-     "out": "2027-02-01",
-     "in": "2027-02-08"
-    },
-    {
      "dest": "ALC",
      "city": "Alicante",
      "country": "Espagne",
-     "price": 53.14,
+     "price": 52.14,
      "out": "2027-02-01",
      "in": "2027-02-04"
     },
     {
-     "dest": "PFO",
-     "city": "Paphos",
-     "country": "Chypre",
-     "price": 54.39,
-     "out": "2027-02-01",
-     "in": "2027-02-08"
+     "dest": "KRK",
+     "city": "Cracovie",
+     "country": "Pologne",
+     "price": 53.04,
+     "out": "2027-02-02",
+     "in": "2027-02-09"
+    },
+    {
+     "dest": "POZ",
+     "city": "Poznań",
+     "country": "Pologne",
+     "price": 53.98,
+     "out": "2027-02-05",
+     "in": "2027-02-07"
     },
     {
      "dest": "RAK",
@@ -3496,28 +3504,28 @@
      "in": "2027-02-09"
     },
     {
+     "dest": "CPH",
+     "city": "Copenhagen",
+     "country": "Danemark",
+     "price": 54.98,
+     "out": "2027-02-01",
+     "in": "2027-02-08"
+    },
+    {
      "dest": "OPO",
      "city": "Porto",
      "country": "Portugal",
-     "price": 55.21,
-     "out": "2027-02-23",
-     "in": "2027-02-27"
-    },
-    {
-     "dest": "SVQ",
-     "city": "Séville",
-     "country": "Espagne",
-     "price": 55.98,
+     "price": 54.98,
      "out": "2027-02-02",
-     "in": "2027-02-05"
+     "in": "2027-02-08"
     },
     {
-     "dest": "KRK",
-     "city": "Cracovie",
-     "country": "Pologne",
-     "price": 55.98,
-     "out": "2027-02-01",
-     "in": "2027-02-08"
+     "dest": "LIS",
+     "city": "Lisbonne",
+     "country": "Portugal",
+     "price": 56.98,
+     "out": "2027-02-24",
+     "in": "2027-03-01"
     },
     {
      "dest": "MLA",
@@ -3528,34 +3536,34 @@
      "in": "2027-02-21"
     },
     {
-     "dest": "POZ",
-     "city": "Poznań",
-     "country": "Pologne",
-     "price": 58.43,
-     "out": "2027-02-05",
-     "in": "2027-02-07"
-    },
-    {
-     "dest": "LIS",
-     "city": "Lisbonne",
-     "country": "Portugal",
-     "price": 58.98,
-     "out": "2027-02-24",
-     "in": "2027-03-01"
-    },
-    {
      "dest": "NDR",
      "city": "Nador",
      "country": "Maroc",
-     "price": 59.29,
+     "price": 57.98,
      "out": "2027-02-02",
      "in": "2027-02-09"
+    },
+    {
+     "dest": "SVQ",
+     "city": "Séville",
+     "country": "Espagne",
+     "price": 57.98,
+     "out": "2027-02-02",
+     "in": "2027-02-05"
+    },
+    {
+     "dest": "WMI",
+     "city": "Varsovie",
+     "country": "Pologne",
+     "price": 57.98,
+     "out": "2027-02-05",
+     "in": "2027-02-12"
     },
     {
      "dest": "ZAG",
      "city": "Zagreb",
      "country": "Croatie",
-     "price": 59.43,
+     "price": 58.16,
      "out": "2027-02-05",
      "in": "2027-02-07"
     },
@@ -3563,39 +3571,39 @@
      "dest": "MAD",
      "city": "Madrid",
      "country": "Espagne",
-     "price": 59.75,
+     "price": 60.04,
      "out": "2027-02-18",
      "in": "2027-02-22"
-    },
-    {
-     "dest": "WMI",
-     "city": "Varsovie",
-     "country": "Pologne",
-     "price": 60.07,
-     "out": "2027-02-05",
-     "in": "2027-02-12"
-    },
-    {
-     "dest": "NAP",
-     "city": "Naples",
-     "country": "Italie",
-     "price": 60.98,
-     "out": "2027-02-05",
-     "in": "2027-02-08"
     },
     {
      "dest": "VLC",
      "city": "Valence",
      "country": "Espagne",
-     "price": 63.98,
+     "price": 60.19,
+     "out": "2027-02-12",
+     "in": "2027-02-14"
+    },
+    {
+     "dest": "NAP",
+     "city": "Naples",
+     "country": "Italie",
+     "price": 61.69,
      "out": "2027-02-05",
-     "in": "2027-02-07"
+     "in": "2027-02-08"
+    },
+    {
+     "dest": "RBA",
+     "city": "Rabat",
+     "country": "Maroc",
+     "price": 66.53,
+     "out": "2027-02-04",
+     "in": "2027-02-10"
     },
     {
      "dest": "AGA",
      "city": "Agadir",
      "country": "Maroc",
-     "price": 68.11,
+     "price": 67.11,
      "out": "2027-02-02",
      "in": "2027-02-04"
     },
@@ -3608,20 +3616,12 @@
      "in": "2027-02-15"
     },
     {
-     "dest": "RBA",
-     "city": "Rabat",
-     "country": "Maroc",
-     "price": 69.98,
-     "out": "2027-02-03",
-     "in": "2027-02-10"
-    },
-    {
      "dest": "VIE",
      "city": "Vienna",
      "country": "Autriche",
-     "price": 69.98,
-     "out": "2027-02-28",
-     "in": "2027-03-07"
+     "price": 70.98,
+     "out": "2027-02-27",
+     "in": "2027-03-06"
     },
     {
      "dest": "BUD",
@@ -3635,7 +3635,7 @@
      "dest": "FAO",
      "city": "Faro",
      "country": "Portugal",
-     "price": 76.48,
+     "price": 75.48,
      "out": "2027-02-18",
      "in": "2027-02-21"
     },
@@ -3643,15 +3643,15 @@
      "dest": "OUD",
      "city": "Oujda",
      "country": "Maroc",
-     "price": 78.79,
+     "price": 77.08,
      "out": "2027-02-01",
-     "in": "2027-02-06"
+     "in": "2027-02-08"
     },
     {
      "dest": "VNO",
      "city": "Vilnius",
      "country": "Lituanie",
-     "price": 93.34,
+     "price": 91.34,
      "out": "2027-02-06",
      "in": "2027-02-08"
     },
@@ -3659,7 +3659,7 @@
      "dest": "SKG",
      "city": "Thessalonique",
      "country": "Grèce",
-     "price": 99.11,
+     "price": 97.11,
      "out": "2027-02-14",
      "in": "2027-02-19"
     },
@@ -3667,7 +3667,7 @@
      "dest": "RVN",
      "city": "Rovaniemi",
      "country": "Finlande",
-     "price": 330.57,
+     "price": 320.14,
      "out": "2027-02-04",
      "in": "2027-02-11"
     }
@@ -3685,15 +3685,15 @@
      "dest": "DUB",
      "city": "Dublin",
      "country": "Irlande",
-     "price": 41.98,
-     "out": "2027-03-04",
-     "in": "2027-03-10"
+     "price": 42.98,
+     "out": "2027-03-24",
+     "in": "2027-03-31"
     },
     {
      "dest": "BHX",
      "city": "Birmingham",
      "country": "Royaume-Uni",
-     "price": 44.08,
+     "price": 43.08,
      "out": "2027-03-07",
      "in": "2027-03-13"
     },
@@ -3706,58 +3706,50 @@
      "in": "2027-03-31"
     },
     {
-     "dest": "ARN",
-     "city": "Stockholm",
-     "country": "Suède",
-     "price": 46.98,
-     "out": "2027-03-08",
-     "in": "2027-03-15"
+     "dest": "TSF",
+     "city": "Venise",
+     "country": "Italie",
+     "price": 47.78,
+     "out": "2027-03-07",
+     "in": "2027-03-13"
     },
     {
      "dest": "MXP",
      "city": "Milan",
      "country": "Italie",
-     "price": 48.46,
+     "price": 48.9,
      "out": "2027-03-12",
      "in": "2027-03-14"
-    },
-    {
-     "dest": "TSF",
-     "city": "Venise",
-     "country": "Italie",
-     "price": 48.78,
-     "out": "2027-03-07",
-     "in": "2027-03-13"
-    },
-    {
-     "dest": "IAS",
-     "city": "IASI",
-     "country": "Roumanie",
-     "price": 48.98,
-     "out": "2027-03-16",
-     "in": "2027-03-21"
-    },
-    {
-     "dest": "TIA",
-     "city": "Tirana",
-     "country": "Albanie",
-     "price": 48.98,
-     "out": "2027-03-08",
-     "in": "2027-03-13"
     },
     {
      "dest": "PSA",
      "city": "Pise",
      "country": "Italie",
-     "price": 50.34,
-     "out": "2027-03-11",
+     "price": 49.34,
+     "out": "2027-03-06",
      "in": "2027-03-13"
+    },
+    {
+     "dest": "ARN",
+     "city": "Stockholm",
+     "country": "Suède",
+     "price": 49.98,
+     "out": "2027-03-08",
+     "in": "2027-03-15"
+    },
+    {
+     "dest": "IAS",
+     "city": "IASI",
+     "country": "Roumanie",
+     "price": 49.98,
+     "out": "2027-03-16",
+     "in": "2027-03-21"
     },
     {
      "dest": "WMI",
      "city": "Varsovie",
      "country": "Pologne",
-     "price": 51,
+     "price": 50,
      "out": "2027-03-05",
      "in": "2027-03-12"
     },
@@ -3765,25 +3757,33 @@
      "dest": "BCN",
      "city": "Barcelone",
      "country": "Espagne",
-     "price": 52.81,
+     "price": 50.81,
      "out": "2027-03-06",
      "in": "2027-03-13"
     },
     {
-     "dest": "KRK",
-     "city": "Cracovie",
-     "country": "Pologne",
-     "price": 53.28,
-     "out": "2027-03-15",
-     "in": "2027-03-22"
+     "dest": "TIA",
+     "city": "Tirana",
+     "country": "Albanie",
+     "price": 50.98,
+     "out": "2027-03-08",
+     "in": "2027-03-13"
     },
     {
      "dest": "CAG",
      "city": "Cagliari",
      "country": "Italie",
-     "price": 53.86,
-     "out": "2027-03-13",
-     "in": "2027-03-20"
+     "price": 51.86,
+     "out": "2027-03-06",
+     "in": "2027-03-08"
+    },
+    {
+     "dest": "KRK",
+     "city": "Cracovie",
+     "country": "Pologne",
+     "price": 52.28,
+     "out": "2027-03-15",
+     "in": "2027-03-22"
     },
     {
      "dest": "WRO",
@@ -3794,50 +3794,58 @@
      "in": "2027-03-27"
     },
     {
+     "dest": "TNG",
+     "city": "Tanger",
+     "country": "Maroc",
+     "price": 54.98,
+     "out": "2027-03-14",
+     "in": "2027-03-21"
+    },
+    {
      "dest": "CLJ",
      "city": "Cluj",
      "country": "Roumanie",
-     "price": 54.86,
+     "price": 55.39,
      "out": "2027-03-10",
      "in": "2027-03-17"
-    },
-    {
-     "dest": "POZ",
-     "city": "Poznań",
-     "country": "Pologne",
-     "price": 55.58,
-     "out": "2027-03-21",
-     "in": "2027-03-28"
     },
     {
      "dest": "CTA",
      "city": "Catane",
      "country": "Italie",
-     "price": 56.98,
+     "price": 55.98,
      "out": "2027-03-24",
      "in": "2027-03-28"
-    },
-    {
-     "dest": "OPO",
-     "city": "Porto",
-     "country": "Portugal",
-     "price": 57.62,
-     "out": "2027-03-06",
-     "in": "2027-03-12"
     },
     {
      "dest": "PMO",
      "city": "Palerme",
      "country": "Italie",
-     "price": 58.8,
+     "price": 56.8,
      "out": "2027-03-28",
      "in": "2027-04-04"
+    },
+    {
+     "dest": "OPO",
+     "city": "Porto",
+     "country": "Portugal",
+     "price": 57.26,
+     "out": "2027-03-06",
+     "in": "2027-03-09"
+    },
+    {
+     "dest": "POZ",
+     "city": "Poznań",
+     "country": "Pologne",
+     "price": 57.78,
+     "out": "2027-03-21",
+     "in": "2027-03-25"
     },
     {
      "dest": "ORK",
      "city": "Cork",
      "country": "Irlande",
-     "price": 58.88,
+     "price": 57.88,
      "out": "2027-03-23",
      "in": "2027-03-26"
     },
@@ -3853,9 +3861,9 @@
      "dest": "FCO",
      "city": "Rome",
      "country": "Italie",
-     "price": 59.24,
-     "out": "2027-03-18",
-     "in": "2027-03-25"
+     "price": 60.1,
+     "out": "2027-03-24",
+     "in": "2027-03-31"
     },
     {
      "dest": "BUD",
@@ -3874,14 +3882,6 @@
      "in": "2027-03-20"
     },
     {
-     "dest": "TNG",
-     "city": "Tanger",
-     "country": "Maroc",
-     "price": 60.98,
-     "out": "2027-03-14",
-     "in": "2027-03-21"
-    },
-    {
      "dest": "IBZ",
      "city": "Ibiza",
      "country": "Espagne",
@@ -3893,25 +3893,41 @@
      "dest": "FEZ",
      "city": "Fes",
      "country": "Maroc",
-     "price": 63.98,
-     "out": "2027-03-05",
-     "in": "2027-03-12"
+     "price": 62.98,
+     "out": "2027-03-04",
+     "in": "2027-03-11"
     },
     {
      "dest": "BLQ",
      "city": "Bologne",
      "country": "Italie",
-     "price": 64.1,
+     "price": 63.1,
      "out": "2027-03-24",
      "in": "2027-03-30"
+    },
+    {
+     "dest": "SVQ",
+     "city": "Séville",
+     "country": "Espagne",
+     "price": 64.14,
+     "out": "2027-03-16",
+     "in": "2027-03-18"
     },
     {
      "dest": "MAD",
      "city": "Madrid",
      "country": "Espagne",
-     "price": 65.58,
+     "price": 64.16,
      "out": "2027-03-04",
      "in": "2027-03-06"
+    },
+    {
+     "dest": "ZAG",
+     "city": "Zagreb",
+     "country": "Croatie",
+     "price": 65.05,
+     "out": "2027-03-31",
+     "in": "2027-04-07"
     },
     {
      "dest": "BRI",
@@ -3919,7 +3935,15 @@
      "country": "Italie",
      "price": 65.98,
      "out": "2027-03-03",
-     "in": "2027-03-05"
+     "in": "2027-03-08"
+    },
+    {
+     "dest": "ZAD",
+     "city": "Zadar",
+     "country": "Croatie",
+     "price": 65.98,
+     "out": "2027-03-31",
+     "in": "2027-04-03"
     },
     {
      "dest": "RAK",
@@ -3927,23 +3951,15 @@
      "country": "Maroc",
      "price": 66.98,
      "out": "2027-03-09",
+     "in": "2027-03-15"
+    },
+    {
+     "dest": "CPH",
+     "city": "Copenhagen",
+     "country": "Danemark",
+     "price": 66.98,
+     "out": "2027-03-08",
      "in": "2027-03-11"
-    },
-    {
-     "dest": "SVQ",
-     "city": "Séville",
-     "country": "Espagne",
-     "price": 67.06,
-     "out": "2027-03-05",
-     "in": "2027-03-09"
-    },
-    {
-     "dest": "MLA",
-     "city": "Malte",
-     "country": "Malte",
-     "price": 67.34,
-     "out": "2027-03-15",
-     "in": "2027-03-22"
     },
     {
      "dest": "REG",
@@ -3954,30 +3970,6 @@
      "in": "2027-04-07"
     },
     {
-     "dest": "CPH",
-     "city": "Copenhagen",
-     "country": "Danemark",
-     "price": 67.98,
-     "out": "2027-03-08",
-     "in": "2027-03-11"
-    },
-    {
-     "dest": "ZAD",
-     "city": "Zadar",
-     "country": "Croatie",
-     "price": 67.98,
-     "out": "2027-03-31",
-     "in": "2027-04-03"
-    },
-    {
-     "dest": "VIE",
-     "city": "Vienna",
-     "country": "Autriche",
-     "price": 68.85,
-     "out": "2027-03-06",
-     "in": "2027-03-08"
-    },
-    {
      "dest": "NAP",
      "city": "Naples",
      "country": "Italie",
@@ -3986,12 +3978,28 @@
      "in": "2027-03-08"
     },
     {
-     "dest": "ZAG",
-     "city": "Zagreb",
-     "country": "Croatie",
-     "price": 69.98,
-     "out": "2027-03-30",
-     "in": "2027-04-02"
+     "dest": "FAO",
+     "city": "Faro",
+     "country": "Portugal",
+     "price": 69.33,
+     "out": "2027-03-11",
+     "in": "2027-03-18"
+    },
+    {
+     "dest": "NDR",
+     "city": "Nador",
+     "country": "Maroc",
+     "price": 70.08,
+     "out": "2027-03-02",
+     "in": "2027-03-09"
+    },
+    {
+     "dest": "VIE",
+     "city": "Vienna",
+     "country": "Autriche",
+     "price": 70.21,
+     "out": "2027-03-06",
+     "in": "2027-03-08"
     },
     {
      "dest": "RBA",
@@ -4002,82 +4010,74 @@
      "in": "2027-03-18"
     },
     {
-     "dest": "VLC",
-     "city": "Valence",
-     "country": "Espagne",
-     "price": 71.39,
-     "out": "2027-03-12",
-     "in": "2027-03-19"
-    },
-    {
-     "dest": "NDR",
-     "city": "Nador",
-     "country": "Maroc",
-     "price": 72.08,
-     "out": "2027-03-02",
-     "in": "2027-03-09"
+     "dest": "MLA",
+     "city": "Malte",
+     "country": "Malte",
+     "price": 71.02,
+     "out": "2027-03-07",
+     "in": "2027-03-12"
     },
     {
      "dest": "ALC",
      "city": "Alicante",
      "country": "Espagne",
-     "price": 72.18,
+     "price": 71.18,
      "out": "2027-03-06",
      "in": "2027-03-11"
     },
     {
-     "dest": "FAO",
-     "city": "Faro",
-     "country": "Portugal",
-     "price": 73.42,
-     "out": "2027-03-14",
+     "dest": "DBV",
+     "city": "Dubrovnik",
+     "country": "Croatie",
+     "price": 71.98,
+     "out": "2027-03-29",
+     "in": "2027-04-05"
+    },
+    {
+     "dest": "VLC",
+     "city": "Valence",
+     "country": "Espagne",
+     "price": 72.19,
+     "out": "2027-03-12",
      "in": "2027-03-19"
     },
     {
      "dest": "LIS",
      "city": "Lisbonne",
      "country": "Portugal",
-     "price": 75.03,
+     "price": 73.03,
      "out": "2027-03-08",
      "in": "2027-03-11"
-    },
-    {
-     "dest": "OUD",
-     "city": "Oujda",
-     "country": "Maroc",
-     "price": 76.21,
-     "out": "2027-03-15",
-     "in": "2027-03-22"
-    },
-    {
-     "dest": "EDI",
-     "city": "Édimbourg",
-     "country": "Royaume-Uni",
-     "price": 76.53,
-     "out": "2027-03-22",
-     "in": "2027-03-26"
-    },
-    {
-     "dest": "DBV",
-     "city": "Dubrovnik",
-     "country": "Croatie",
-     "price": 78.98,
-     "out": "2027-03-29",
-     "in": "2027-04-05"
     },
     {
      "dest": "FSC",
      "city": "Figari",
      "country": "France",
-     "price": 83.98,
+     "price": 75.18,
      "out": "2027-03-30",
      "in": "2027-04-01"
+    },
+    {
+     "dest": "EDI",
+     "city": "Édimbourg",
+     "country": "Royaume-Uni",
+     "price": 75.53,
+     "out": "2027-03-22",
+     "in": "2027-03-26"
+    },
+    {
+     "dest": "OUD",
+     "city": "Oujda",
+     "country": "Maroc",
+     "price": 77.1,
+     "out": "2027-03-15",
+     "in": "2027-03-22"
     },
     {
      "dest": "SKG",
      "city": "Thessalonique",
      "country": "Grèce",
-     "price": 84.38,
+     "price": 83.62,
      "out": "2027-03-07",
      "in": "2027-03-14"
     },
@@ -4085,7 +4085,7 @@
      "dest": "GDN",
      "city": "Gdańsk",
      "country": "Pologne",
-     "price": 86.98,
+     "price": 85.98,
      "out": "2027-03-31",
      "in": "2027-04-07"
     },
@@ -4093,25 +4093,25 @@
      "dest": "AGA",
      "city": "Agadir",
      "country": "Maroc",
-     "price": 87.1,
+     "price": 86.42,
      "out": "2027-03-11",
      "in": "2027-03-16"
-    },
-    {
-     "dest": "BDS",
-     "city": "Brindisi",
-     "country": "Italie",
-     "price": 87.98,
-     "out": "2027-03-30",
-     "in": "2027-04-06"
     },
     {
      "dest": "FNC",
      "city": "Funchal",
      "country": "Portugal",
-     "price": 87.98,
-     "out": "2027-03-31",
-     "in": "2027-04-03"
+     "price": 89.86,
+     "out": "2027-03-30",
+     "in": "2027-04-01"
+    },
+    {
+     "dest": "VNO",
+     "city": "Vilnius",
+     "country": "Lituanie",
+     "price": 92.94,
+     "out": "2027-03-22",
+     "in": "2027-03-28"
     },
     {
      "dest": "PFO",
@@ -4122,19 +4122,27 @@
      "in": "2027-03-22"
     },
     {
-     "dest": "VNO",
-     "city": "Vilnius",
-     "country": "Lituanie",
-     "price": 94.94,
-     "out": "2027-03-22",
-     "in": "2027-03-28"
-    },
-    {
      "dest": "AGP",
      "city": "Malaga",
      "country": "Espagne",
-     "price": 99,
+     "price": 95,
      "out": "2027-03-31",
+     "in": "2027-04-02"
+    },
+    {
+     "dest": "BDS",
+     "city": "Brindisi",
+     "country": "Italie",
+     "price": 95.98,
+     "out": "2027-03-30",
+     "in": "2027-04-06"
+    },
+    {
+     "dest": "TRS",
+     "city": "Trieste",
+     "country": "Italie",
+     "price": 104.98,
+     "out": "2027-03-29",
      "in": "2027-04-02"
     },
     {
@@ -4154,18 +4162,10 @@
      "in": "2027-04-06"
     },
     {
-     "dest": "TRS",
-     "city": "Trieste",
-     "country": "Italie",
-     "price": 114.98,
-     "out": "2027-03-29",
-     "in": "2027-04-02"
-    },
-    {
      "dest": "PRG",
      "city": "Prague",
      "country": "République tchèque",
-     "price": 116.98,
+     "price": 115.98,
      "out": "2027-03-30",
      "in": "2027-04-01"
     },
@@ -4173,7 +4173,7 @@
      "dest": "TFS",
      "city": "Tenerife",
      "country": "Espagne",
-     "price": 167.37,
+     "price": 152.07,
      "out": "2027-03-28",
      "in": "2027-03-31"
     },
@@ -4181,7 +4181,7 @@
      "dest": "ESU",
      "city": "Essaouira",
      "country": "Maroc",
-     "price": 192.98,
+     "price": 191.98,
      "out": "2027-03-29",
      "in": "2027-04-01"
     },
