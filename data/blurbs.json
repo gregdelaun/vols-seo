@@ -1274,5 +1274,16 @@
       "Se promener au lac Ukiel",
       "Explorer la vieille ville"
     ]
+  },
+  "BIO": {
+    "cityFr": "Bilbao",
+    "countryFr": "Espagne",
+    "blurb": "Capitale du Pays basque, Bilbao séduit par son audace architecturale et son art de vivre. Ne manque pas le mythique musée Guggenheim avant de savourer des pintxos dans les bars animés du Casco Viejo.",
+    "bestSeason": "mai à octobre",
+    "todo": [
+      "Visiter le musée Guggenheim",
+      "Manger des pintxos",
+      "Monter au funiculaire d'Artxanda"
+    ]
   }
 }

@@ -1274,5 +1274,16 @@
       "Wandelen bij het Ukielmeer",
       "De oude stad verkennen"
     ]
+  },
+  "BIO": {
+    "cityNl": "Bilbao",
+    "countryNl": "Spanje",
+    "blurb": "Als hoofdstad van Baskenland bekoort Bilbao met zijn architecturale lef en levensgenieterscultuur. Mis het legendarische Guggenheim-museum niet en proef daarna heerlijke pintxos in de levendige bars van de Casco Viejo.",
+    "bestSeason": "mei tot oktober",
+    "todo": [
+      "Breng een bezoek aan het Guggenheim-museum",
+      "Eet pintxos",
+      "Neem de kabelbaan van Artxanda naar boven"
+    ]
   }
 }
